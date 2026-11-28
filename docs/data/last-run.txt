@@ -1,5 +1,4 @@
-Full scan 07:24 Brisbane: 33 scanned, 24 scored, 2 above 65. On-chain volume Normal (1.05x 7-day avg).
-Signal MIHAO: open, open -0.35R.
+Full scan 08:24 Brisbane: 34 scanned, 23 scored, 2 above 65. On-chain volume Normal (1.06x 7-day avg).
 Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: PONS (top 10 wallets hold 52.5% (gate 30%)), TRUMP (Top 10 holders high ownership), SPCX (Mint Authority still enabled), ANSEM (Single holder ownership).
+Removed for token safety: SPCX (Mint Authority still enabled), PONS (top 10 wallets hold 52.5% (gate 30%)), TRUMP (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 36.3% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
