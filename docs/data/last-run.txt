@@ -1,4 +1,5 @@
-Hourly refresh 06:12 Brisbane: 7 tracked coins refreshed, 7 scored, 2 above 65. On-chain volume Normal (1.03x 7-day avg).
-NEW bid-ready: MIHAO (Solana) Liquidity sweep reclaim, opp 92, checks 6/6, stop 37.5% away, upside 158.6%. Entry 0.0059313-0.0063597, stop 0.0038408, TP 0.0087084 / 0.011451 / 0.01589.
+Full scan 07:24 Brisbane: 33 scanned, 24 scored, 2 above 65. On-chain volume Normal (1.05x 7-day avg).
+Signal MIHAO: open, open -0.35R.
 Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: PONS (top 10 wallets hold 52.5% (gate 30%)), TRUMP (Top 10 holders high ownership), SPCX (Mint Authority still enabled), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
