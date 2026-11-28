@@ -1,4 +1,4 @@
-Full scan 04:26 Brisbane: 35 scanned, 25 scored, 1 above 65. On-chain volume Normal (1.06x 7-day avg).
+Full scan 05:26 Brisbane: 36 scanned, 26 scored, 3 above 65. On-chain volume Normal (1.03x 7-day avg).
 Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: CASHCAT (top 10 wallets hold 36.3% (gate 30%)), SPCX (Mint Authority still enabled), PONS (top 10 wallets hold 52.5% (gate 30%)), NET (owner can mint more).
+Removed for token safety: CASHCAT (top 10 wallets hold 36.3% (gate 30%)), SPCX (Mint Authority still enabled), PONS (top 10 wallets hold 52.5% (gate 30%)), TRUMP (Top 10 holders high ownership), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
