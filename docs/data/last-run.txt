@@ -1,5 +1,4 @@
-Full scan 10:26 Brisbane: 36 scanned, 27 scored, 1 above 65. On-chain volume Normal (1.12x 7-day avg).
-No longer bid-ready: MIHAO (Solana).
+Full scan 11:27 Brisbane: 34 scanned, 25 scored, 1 above 65. On-chain volume Normal (1.05x 7-day avg).
 Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: PNUT (Single holder ownership), SPCX (Mint Authority still enabled), ANSEM (Single holder ownership), PONS (top 10 wallets hold 52.5% (gate 30%)).
+Removed for token safety: ANSEM (Single holder ownership), SPCX (Mint Authority still enabled), FARTCOIN (top 10 wallets hold 32.9% (gate 30%)), PONS (top 10 wallets hold 52.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
