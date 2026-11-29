@@ -1,1 +1,1 @@
-[]
+[{"id":"ROB:GLDSTN","coin":"GLDSTN","chain":"Robinhood","pool":"0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e","token":"0xfce34d21a92069100e3226638140706cf03a266e","signal":"Watch","liquidity":598403,"rug":"warn","at":"2026-11-29T12:22:55Z","zoneLow":0.0057949,"zoneHigh":0.00586163,"stop":0.00553685,"tp1":0.00612502,"tp2":0.0064201,"tp3":0.00671519,"rr2":2.03,"riskPct":5,"volDay":"Strong","opp":71,"expireH":48}]

@@ -1,4 +1,6 @@
-Hourly refresh 21:12 Brisbane: 7 tracked coins refreshed, 7 scored, 3 above 65. On-chain volume Normal (1.1x 7-day avg).
-NEW watch: CLAUDIA (Solana) Bottom reversal, opp 67, checks 5/6, stop 16.5% away, upside 93.5%; volume fading.
-Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Full scan 22:28 Brisbane: 40 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.17x 7-day avg).
+NEW watch: GLDSTN (Robinhood) Breakout retest, opp 71, checks 6/6, stop null% away, upside null%.
+NEW watch: SI (Solana) Bottom reversal, opp 66, checks 4/6, stop 27.2% away, upside 81.6%; volume fading; weak last 6h.
+Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: PONS (top 10 wallets hold 52.5% (gate 30%)), SPCX (Mint Authority still enabled), NET (owner can mint more), CASHCAT (top 10 wallets hold 36.3% (gate 30%)), ANSEM (Single holder ownership), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
