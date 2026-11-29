@@ -1,4 +1,5 @@
-Full scan 09:25 Brisbane: 36 scanned, 26 scored, 2 above 65. On-chain volume Strong (1.18x 7-day avg).
+Full scan 10:26 Brisbane: 36 scanned, 27 scored, 1 above 65. On-chain volume Normal (1.12x 7-day avg).
+No longer bid-ready: MIHAO (Solana).
 Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), SPCX (Mint Authority still enabled), PONS (top 10 wallets hold 52.5% (gate 30%)), $WIF (top 10 wallets hold 42% (gate 30%)).
+Removed for token safety: PNUT (Single holder ownership), SPCX (Mint Authority still enabled), ANSEM (Single holder ownership), PONS (top 10 wallets hold 52.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
