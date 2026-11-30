@@ -1,4 +1,6 @@
-Full scan 09:27 Brisbane: 41 scanned, 29 scored, 2 above 65. On-chain volume Normal (1.02x 7-day avg).
+Full scan 10:27 Brisbane: 39 scanned, 28 scored, 3 above 65. On-chain volume Normal (1.01x 7-day avg).
+NEW watch: WOJAK (Solana) Double bottom, opp 68, checks 4/6, stop null% away, upside null%; volume figures disagree; volume fading; paid DexScreener boost active (promotion, not organic demand).
+Signal MIHAO: stopped out, result -1.06R.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SPCX (Mint Authority still enabled).
+Removed for token safety: SPCX (Mint Authority still enabled), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
