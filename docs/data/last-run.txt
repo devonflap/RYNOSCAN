@@ -1,4 +1,3 @@
-Full scan 17:28 Brisbane: 44 scanned, 33 scored, 3 above 65. On-chain volume Normal (1.04x 7-day avg).
-Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SPCX (Mint Authority still enabled), USELESS (top 10 wallets hold 38.8% (gate 30%)), ANSEM (Single holder ownership).
+Hourly refresh 18:13 Brisbane: 8 tracked coins refreshed, 8 scored, 2 above 65. On-chain volume Normal (1.04x 7-day avg).
+Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
