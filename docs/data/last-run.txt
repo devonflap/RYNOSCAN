@@ -1,3 +1,6 @@
-Hourly refresh 19:14 Brisbane: 8 tracked coins refreshed, 8 scored, 0 above 65. On-chain volume Normal (1.04x 7-day avg).
+Full scan 20:30 Brisbane: 44 scanned, 35 scored, 3 above 65. On-chain volume Normal (1.14x 7-day avg).
+NEW watch: DOPE (Solana) Volume breakout, opp 84, checks 6/6, stop null% away, upside null%.
+NEW watch: TRIPLET (Solana) Breakout retest, opp 71, checks 4/6, stop null% away, upside null%; volume figures disagree; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: SPCX (Mint Authority still enabled), USELESS (top 10 wallets hold 38.8% (gate 30%)), ANSEM (Single holder ownership), SWARMS (Single holder ownership), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
