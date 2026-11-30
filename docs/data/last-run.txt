@@ -1,3 +1,5 @@
-Hourly refresh 21:13 Brisbane: 8 tracked coins refreshed, 8 scored, 2 above 65. On-chain volume Normal (1.14x 7-day avg).
+Full scan 22:30 Brisbane: 45 scanned, 35 scored, 2 above 65. On-chain volume Strong (1.17x 7-day avg).
+NEW watch: WOJAK (Solana) Breakout retest, opp 72, checks 4/6, stop null% away, upside null%; volume figures disagree; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: USELESS (top 10 wallets hold 38.8% (gate 30%)), ANSEM (Single holder ownership), SPCX (Mint Authority still enabled), SWARMS (Single holder ownership), GEOD(SOL) (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
