@@ -1,7 +1,3 @@
-Full scan 02:31 Brisbane: 44 scanned, 36 scored, 5 above 65. On-chain volume Strong (1.17x 7-day avg).
-NEW watch: JOB (Solana) Breakout retest, opp 74, checks 4/6, stop 24.4% away, upside 73.2%; more sellers than buyers in the last hour; weak last 6h.
-NEW watch: FRONG (Robinhood) Base breakout, opp 69, checks 5/6, stop 16.3% away, upside 48.9%; volume fading.
-NEW watch: WOJAK (Solana) Breakout retest, opp 68, checks 4/6, stop null% away, upside null%; volume fading; weak last 6h.
+Hourly refresh 03:13 Brisbane: 9 tracked coins refreshed, 9 scored, 4 above 65. On-chain volume Strong (1.17x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: CASHCAT (top 10 wallets hold 36.4% (gate 30%)), USELESS (top 10 wallets hold 38.8% (gate 30%)), SWARMS (Single holder ownership), SPCX (Mint Authority still enabled), ANSEM (Single holder ownership), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
