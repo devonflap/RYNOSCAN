@@ -1,6 +1,5 @@
-Full scan 22:29 Brisbane: 43 scanned, 35 scored, 2 above 65. On-chain volume Strong (1.37x 7-day avg).
-No longer bid-ready: TROLL (Solana).
-NEW watch: JOB (Solana) Trend pullback, opp 76, checks 5/6, stop 52.3% away, upside 157%; more sellers than buyers in the last hour.
+Full scan 23:29 Brisbane: 40 scanned, 33 scored, 3 above 65. On-chain volume Strong (1.21x 7-day avg).
+NEW watch: STONK (Solana) Double bottom, opp 71, checks 6/6, stop 15.1% away, upside 45.3%.
 Market: SOL risk-on, ETH neutral.
-Removed for token safety: PONS (top 10 wallets hold 52.4% (gate 30%)), TRUMP (Top 10 holders high ownership), CARDS (Top 10 holders high ownership), MET (top 10 wallets hold 80.4% (gate 30%)).
+Removed for token safety: PONS (top 10 wallets hold 52.4% (gate 30%)), CARDS (Top 10 holders high ownership), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
