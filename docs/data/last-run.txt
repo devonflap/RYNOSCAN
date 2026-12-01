@@ -1,4 +1,4 @@
-Full scan 11:31 Brisbane: 42 scanned, 35 scored, 2 above 65. On-chain volume Strong (1.19x 7-day avg).
-Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SPCX (Mint Authority still enabled), TRUMP (Top 10 holders high ownership), ANSEM (Single holder ownership).
+Full scan 12:30 Brisbane: 42 scanned, 37 scored, 2 above 65. On-chain volume Strong (1.26x 7-day avg).
+Market: SOL neutral, ETH neutral.
+Removed for token safety: TRUMP (Top 10 holders high ownership), ANSEM (Single holder ownership), CBUCKS (top 10 wallets hold 33.9% (gate 30%)), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
