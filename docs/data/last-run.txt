@@ -1,5 +1,3 @@
-Full scan 15:31 Brisbane: 43 scanned, 37 scored, 3 above 65. On-chain volume Strong (1.32x 7-day avg).
-NEW watch: STONK (Solana) Base breakout, opp 66, checks 4/6, stop 14.7% away, upside 44.1%; more sellers than buyers in the last hour; volume fading.
+Hourly refresh 16:14 Brisbane: 6 tracked coins refreshed, 6 scored, 2 above 65. On-chain volume Strong (1.32x 7-day avg).
 Market: SOL risk-on, ETH neutral.
-Removed for token safety: TRUMP (Top 10 holders high ownership), CARDS (Top 10 holders high ownership), ANSEM (Single holder ownership), ACT (Top 10 holders high ownership), PONS (top 10 wallets hold 52.4% (gate 30%)), USELESS (top 10 wallets hold 38.8% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
