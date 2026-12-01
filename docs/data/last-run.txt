@@ -1,4 +1,5 @@
-Hourly refresh 03:14 Brisbane: 6 tracked coins refreshed, 6 scored, 3 above 65. On-chain volume Strong (1.38x 7-day avg).
-NEW bid-ready: CATE (Solana) Base breakout, opp 80, checks 6/6, stop 13.6% away, upside 40.9%. Entry 0.018679-0.019115, stop 0.01632, TP 0.021474 / 0.024051 / 0.026628.
-Market: SOL risk-on, ETH neutral.
+Hourly refresh 04:14 Brisbane: 6 tracked coins refreshed, 6 scored, 3 above 65. On-chain volume Strong (1.38x 7-day avg).
+No longer bid-ready: CATE (Solana).
+Signal TROLL: open, open -0.14R.
+Market: SOL risk-on, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
