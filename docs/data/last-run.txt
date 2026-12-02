@@ -1,7 +1,4 @@
-Full scan 11:31 Brisbane: 41 scanned, 32 scored, 3 above 65. On-chain volume Strong (2.4x 7-day avg).
-No longer bid-ready: TROLL (Solana).
-NEW watch: CATE (Solana) Volume breakout, opp 68, checks 5/6, stop 22.1% away, upside 66.2%; volume fading.
-NEW watch: CLAUDIA (Solana) Inverse H&S, opp 66, checks 3/6, stop null% away, upside null%; more sellers than buyers in the last hour; volume fading; weak last 6h.
+Hourly refresh 12:15 Brisbane: 7 tracked coins refreshed, 7 scored, 2 above 65. On-chain volume Strong (2.4x 7-day avg).
+NEW bid-ready: WOJAK (Solana) Breakout retest, opp 85, checks 5/6, stop 19.3% away, upside 58%. Entry 0.00096546-0.0010599, stop 0.00081706, TP 0.0012083 / 0.001404 / 0.0015996.
 Market: SOL risk-on, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), CASHCAT (top 10 wallets hold 37.6% (gate 30%)), TRUMP (Top 10 holders high ownership), BP (Mint Authority still enabled), CARDS (Top 10 holders high ownership), $WIF (top 10 wallets hold 42% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
