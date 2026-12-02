@@ -1,5 +1,5 @@
-Full scan 01:31 Brisbane: 45 scanned, 34 scored, 1 above 65. On-chain volume Strong (2.25x 7-day avg).
-NEW watch: BRUH (Solana) Bottom reversal, opp 78, checks 6/6, stop 23.3% away, upside 192.8%; paid DexScreener boost active (promotion, not organic demand).
+Full scan 02:33 Brisbane: 45 scanned, 33 scored, 1 above 65. On-chain volume Strong (2.31x 7-day avg).
+NEW bid-ready: BATON (Solana) Breakout retest, opp 79, checks 5/6, stop 20.6% away, upside 61.8%. Entry 0.0045633-0.0048158, stop 0.003723, TP 0.0056561 / 0.0066227 / 0.0075892.
 Market: SOL risk-on, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 37.6% (gate 30%)), BONK (top 10 wallets hold 36.3% (gate 30%)), ANSEM (Single holder ownership), SPCX (Mint Authority still enabled), CARDS (Top 10 holders high ownership).
+Removed for token safety: TRUMP (Top 10 holders high ownership), USELESS (top 10 wallets hold 38.6% (gate 30%)), TTWO (Mint Authority still enabled), BONK (top 10 wallets hold 36.3% (gate 30%)), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
