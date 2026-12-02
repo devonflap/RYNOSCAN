@@ -1,4 +1,6 @@
-Full scan 04:27 Brisbane: 41 scanned, 29 scored, 2 above 65. On-chain volume Strong (1.98x 7-day avg).
+Full scan 05:28 Brisbane: 44 scanned, 31 scored, 4 above 65. On-chain volume Strong (1.63x 7-day avg).
+No longer bid-ready: BATON (Solana).
+NEW watch: GLDSTN (Robinhood) Ascending triangle, opp 73, checks 5/6, stop 9.2% away, upside 27.6%; more sellers than buyers in the last hour.
 Market: SOL risk-on, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), USELESS (top 10 wallets hold 38.6% (gate 30%)), SPCX (Mint Authority still enabled), BONK (top 10 wallets hold 36.3% (gate 30%)), ANSEM (Single holder ownership), PONS (top 10 wallets hold 52.7% (gate 30%)).
+Removed for token safety: TRUMP (Top 10 holders high ownership), USELESS (top 10 wallets hold 38.6% (gate 30%)), BONK (top 10 wallets hold 36.3% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
