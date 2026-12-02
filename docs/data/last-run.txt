@@ -1,5 +1,5 @@
-Full scan 00:29 Brisbane: 46 scanned, 34 scored, 1 above 65. On-chain volume Strong (2.34x 7-day avg).
-NEW watch: GLDSTN (Robinhood) Ascending triangle, opp 82, checks 6/6, stop 10.6% away, upside 31.7%.
+Full scan 01:31 Brisbane: 45 scanned, 34 scored, 1 above 65. On-chain volume Strong (2.25x 7-day avg).
+NEW watch: BRUH (Solana) Bottom reversal, opp 78, checks 6/6, stop 23.3% away, upside 192.8%; paid DexScreener boost active (promotion, not organic demand).
 Market: SOL risk-on, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 37.6% (gate 30%)), ANSEM (Single holder ownership).
+Removed for token safety: TRUMP (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 37.6% (gate 30%)), BONK (top 10 wallets hold 36.3% (gate 30%)), ANSEM (Single holder ownership), SPCX (Mint Authority still enabled), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
