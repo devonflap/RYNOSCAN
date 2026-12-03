@@ -1,3 +1,4 @@
-Hourly refresh 23:15 Brisbane: 7 tracked coins refreshed, 7 scored, 6 above 65. On-chain volume Strong (1.91x 7-day avg).
+Hourly refresh 00:15 Brisbane: 7 tracked coins refreshed, 7 scored, 6 above 65. On-chain volume Strong (1.91x 7-day avg).
+NEW watch: JUGGERNAUT (Robinhood) Breakout retest, opp 73, checks 4/6, stop 18.1% away, upside 54.3%; volume fading; weak last 6h.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
