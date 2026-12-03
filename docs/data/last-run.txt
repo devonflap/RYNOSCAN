@@ -1,4 +1,3 @@
-Hourly refresh 19:14 Brisbane: 6 tracked coins refreshed, 6 scored, 5 above 65. On-chain volume Strong (1.44x 7-day avg).
-NEW watch: DELTA (Robinhood) Breakout retest, opp 75, checks 4/6, stop 14% away, upside 41.9%; volume fading; weak last 6h.
+Hourly refresh 20:14 Brisbane: 6 tracked coins refreshed, 6 scored, 5 above 65. On-chain volume Strong (1.44x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
