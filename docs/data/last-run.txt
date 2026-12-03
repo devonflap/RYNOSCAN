@@ -1,3 +1,5 @@
-Hourly refresh 13:14 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (1.15x 7-day avg).
+Full scan 14:31 Brisbane: 44 scanned, 33 scored, 4 above 65. On-chain volume Normal (1.11x 7-day avg).
+NEW watch: DELTA (Robinhood) Breakout retest, opp 78, checks 4/6, stop null% away, upside null%; more sellers than buyers in the last hour; volume fading.
 Market: SOL neutral, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: TRUMP (Top 10 holders high ownership), ANSEM (Single holder ownership), PONS (top 10 wallets hold 52.7% (gate 30%)), SPCXX (Mint Authority still enabled), FRONTIER (Mint Authority still enabled), ANT (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
