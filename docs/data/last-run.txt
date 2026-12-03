@@ -1,4 +1,6 @@
-Hourly refresh 21:14 Brisbane: 5 tracked coins refreshed, 5 scored, 4 above 65. On-chain volume Strong (1.44x 7-day avg).
-Signal MOW: open (TP1 hit), open 1.74R.
+Full scan 22:32 Brisbane: 41 scanned, 37 scored, 6 above 65. On-chain volume Strong (1.91x 7-day avg).
+NEW watch: MEME (Robinhood) Breakout retest, opp 70, checks 4/6, stop 16.2% away, upside 48.6%; volume fading; weak last 6h.
+NEW watch: JUGGERNAUT (Robinhood) Breakout retest, opp 66, checks 3/6, stop 18.1% away, upside 54.3%; more sellers than buyers in the last hour; volume fading; weak last 6h.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: ANT (Mint Authority still enabled), CARDS (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 37.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
