@@ -1,3 +1,4 @@
-Hourly refresh 20:14 Brisbane: 6 tracked coins refreshed, 6 scored, 5 above 65. On-chain volume Strong (1.44x 7-day avg).
+Hourly refresh 21:14 Brisbane: 5 tracked coins refreshed, 5 scored, 4 above 65. On-chain volume Strong (1.44x 7-day avg).
+Signal MOW: open (TP1 hit), open 1.74R.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
