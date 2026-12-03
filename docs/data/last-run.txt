@@ -1,3 +1,4 @@
-Hourly refresh 16:14 Brisbane: 6 tracked coins refreshed, 6 scored, 3 above 65. On-chain volume Normal (1.11x 7-day avg).
+Hourly refresh 17:14 Brisbane: 5 tracked coins refreshed, 5 scored, 2 above 65. On-chain volume Normal (1.11x 7-day avg).
+Signal CATE: stopped after TP2 (TP2 hit), result 0.8R.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
