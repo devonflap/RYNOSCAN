@@ -1,4 +1,3 @@
-Hourly refresh 20:14 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (2.32x 7-day avg).
-Signal MOW: time exit (7 days) (TP1 hit), result 1.82R.
+Hourly refresh 21:13 Brisbane: 3 tracked coins refreshed, 3 scored, 2 above 65. On-chain volume Strong (2.32x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
