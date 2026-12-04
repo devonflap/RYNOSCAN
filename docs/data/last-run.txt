@@ -1,3 +1,7 @@
-Hourly refresh 21:13 Brisbane: 3 tracked coins refreshed, 3 scored, 2 above 65. On-chain volume Strong (2.32x 7-day avg).
+Full scan 22:32 Brisbane: 41 scanned, 36 scored, 6 above 65. On-chain volume Strong (2.16x 7-day avg).
+NEW watch: JOB (Solana) Breakout retest, opp 76, checks 5/6, stop null% away, upside null%; volume fading.
+NEW watch: NIO (Solana) Bottom reversal, opp 74, checks 5/6, stop 66.8% away, upside 200.3%; volume fading.
+NEW watch: TROLL (Solana) Bottom reversal, opp 67, checks 5/6, stop 28.5% away, upside 85.4%; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: USELESS (top 10 wallets hold 37.4% (gate 30%)), TRUMP (Top 10 holders high ownership), ACT (Top 10 holders high ownership), CARDS (Top 10 holders high ownership), DJT (Mint Authority still enabled), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
