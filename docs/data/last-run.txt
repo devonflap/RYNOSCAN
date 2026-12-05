@@ -1,5 +1,4 @@
-Full scan 10:33 Brisbane: 45 scanned, 39 scored, 8 above 65. On-chain volume Strong (1.53x 7-day avg).
-NEW watch: STONK (Solana) Bottom reversal, opp 68, checks 5/6, stop 21.1% away, upside 89.1%; more sellers than buyers in the last hour.
+Hourly refresh 11:15 Brisbane: 8 tracked coins refreshed, 8 scored, 2 above 65. On-chain volume Strong (1.53x 7-day avg).
+NEW watch: MEME (Robinhood) Breakout retest, opp 74, checks 4/6, stop 9.9% away, upside 64.1%; volume fading; weak last 6h.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: VINE (top 10 wallets hold 42% (gate 30%)), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
