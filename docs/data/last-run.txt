@@ -1,3 +1,6 @@
-Hourly refresh 21:13 Brisbane: 4 tracked coins refreshed, 4 scored, 4 above 65. On-chain volume Strong (1.57x 7-day avg).
+Full scan 22:31 Brisbane: 44 scanned, 39 scored, 5 above 65. On-chain volume Strong (1.43x 7-day avg).
+NEW watch: SI (Solana) Breakout retest, opp 76, checks 5/6, stop 31.5% away, upside 117.2%; volume fading.
+NEW watch: POIS (Solana) Breakout retest, opp 75, checks 4/6, stop null% away, upside null%; more sellers than buyers in the last hour; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: BIRB (Top 10 holders high ownership), ACT (Top 10 holders high ownership), VINE (top 10 wallets hold 42% (gate 30%)), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
