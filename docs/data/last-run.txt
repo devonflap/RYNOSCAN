@@ -1,3 +1,5 @@
-Hourly refresh 09:13 Brisbane: 3 tracked coins refreshed, 3 scored, 3 above 65. On-chain volume Strong (1.35x 7-day avg).
+Full scan 10:33 Brisbane: 45 scanned, 39 scored, 8 above 65. On-chain volume Strong (1.53x 7-day avg).
+NEW watch: STONK (Solana) Bottom reversal, opp 68, checks 5/6, stop 21.1% away, upside 89.1%; more sellers than buyers in the last hour.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: VINE (top 10 wallets hold 42% (gate 30%)), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
