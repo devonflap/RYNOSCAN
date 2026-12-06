@@ -1,4 +1,6 @@
-Full scan 10:32 Brisbane: 42 scanned, 35 scored, 2 above 65. On-chain volume Normal (1.01x 7-day avg).
+Full scan 11:30 Brisbane: 40 scanned, 32 scored, 4 above 65. On-chain volume Normal (0.9x 7-day avg).
+NEW watch: MIHAO (Solana) Bottom reversal, opp 76, checks 6/6, stop 31.5% away, upside 210.7%.
+NEW watch: TIBBIR (Robinhood) Liquidity sweep reclaim, opp 66, checks 5/6, stop 13.3% away, upside 33.6%; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), $WIF (top 10 wallets hold 41.6% (gate 30%)), VINE (top 10 wallets hold 41.6% (gate 30%)), CASHCAT (top 10 wallets hold 38.3% (gate 30%)), FARTCOIN (top 10 wallets hold 31.1% (gate 30%)), WXRP (Mint Authority still enabled).
+Removed for token safety: TRUMP (Top 10 holders high ownership), FARTCOIN (top 10 wallets hold 31.1% (gate 30%)), CARDS (Top 10 holders high ownership), PIPPIN (top 10 wallets hold 69.7% (gate 30%)), NET (owner can mint more), $WIF (top 10 wallets hold 41.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
