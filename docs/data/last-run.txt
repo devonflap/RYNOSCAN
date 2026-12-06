@@ -1,4 +1,3 @@
-Hourly refresh 23:14 Brisbane: 6 tracked coins refreshed, 6 scored, 6 above 65. On-chain volume Normal (0.85x 7-day avg).
-NEW watch: FARTCOIN  (Solana) Liquidity sweep reclaim, opp 86, checks 6/6, stop 16.8% away, upside 53.1%.
+Hourly refresh 00:15 Brisbane: 6 tracked coins refreshed, 6 scored, 5 above 65. On-chain volume Normal (0.85x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
