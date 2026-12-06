@@ -1,3 +1,4 @@
-Hourly refresh 09:13 Brisbane: 4 tracked coins refreshed, 4 scored, 4 above 65. On-chain volume Strong (1.26x 7-day avg).
+Full scan 10:32 Brisbane: 42 scanned, 35 scored, 2 above 65. On-chain volume Normal (1.01x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: TRUMP (Top 10 holders high ownership), $WIF (top 10 wallets hold 41.6% (gate 30%)), VINE (top 10 wallets hold 41.6% (gate 30%)), CASHCAT (top 10 wallets hold 38.3% (gate 30%)), FARTCOIN (top 10 wallets hold 31.1% (gate 30%)), WXRP (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
