@@ -1,5 +1,4 @@
-Full scan 08:29 Brisbane: 39 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.3x 7-day avg).
-NEW watch: PSYOPANIME (Solana) Double bottom, opp 75, checks 5/6, stop 37.7% away, upside 113%; volume figures disagree.
+Full scan 09:29 Brisbane: 39 scanned, 30 scored, 2 above 65. On-chain volume Strong (1.2x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), QTC (Mint Authority still enabled), AVA (Top 10 holders high ownership), USELESS (top 10 wallets hold 39.7% (gate 30%)), ANSEM (Single holder ownership), $WIF (top 10 wallets hold 41.7% (gate 30%)).
+Removed for token safety: TRUMP (Top 10 holders high ownership), PONS (top 10 wallets hold 52.2% (gate 30%)), AVA (Top 10 holders high ownership), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
