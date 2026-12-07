@@ -1,7 +1,4 @@
-Full scan 14:35 Brisbane: 35 scanned, 27 scored, 5 above 65. On-chain volume Normal (1.05x 7-day avg).
-NEW watch: JOB (Solana) Breakout retest, opp 73, checks 5/6, stop 31.7% away, upside 92.8%; volume fading.
-NEW watch: CATE (Solana) Falling wedge, opp 71, checks 4/6, stop 16.6% away, upside 48.8%; more sellers than buyers in the last hour; volume fading.
-NEW watch: FARTCOIN (Solana) Liquidity sweep reclaim, opp 68, checks 4/6, stop 21.4% away, upside 43.7%; more sellers than buyers in the last hour; volume fading.
+Hourly refresh 15:13 Brisbane: 4 tracked coins refreshed, 4 scored, 4 above 65. On-chain volume Normal (1.05x 7-day avg).
+NEW watch: FARTCOIN  (Solana) Liquidity sweep reclaim, opp 68, checks 4/6, stop 21.4% away, upside 43.7%; more sellers than buyers in the last hour; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ACT (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
