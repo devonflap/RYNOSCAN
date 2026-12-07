@@ -1,5 +1,4 @@
-Full scan 05:28 Brisbane: 32 scanned, 24 scored, 2 above 65. On-chain volume Strong (1.25x 7-day avg).
-NEW watch: FARTCOIN (Solana) Bottom reversal, opp 67, checks 5/6, stop 24.2% away, upside 72.6%; volume fading.
+Full scan 06:24 Brisbane: 36 scanned, 25 scored, 0 above 65. On-chain volume Strong (1.27x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), AVA (Top 10 holders high ownership), USELESS (top 10 wallets hold 39.7% (gate 30%)), $WIF (top 10 wallets hold 41.7% (gate 30%)).
+Removed for token safety: TRUMP (Top 10 holders high ownership), BOME (Single holder ownership), AVA (Top 10 holders high ownership), $WIF (top 10 wallets hold 41.7% (gate 30%)), USELESS (top 10 wallets hold 39.7% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
