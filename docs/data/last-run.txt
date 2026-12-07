@@ -1,5 +1,4 @@
-Full scan 22:30 Brisbane: 39 scanned, 31 scored, 2 above 65. On-chain volume Strong (1.21x 7-day avg).
-NEW watch: FARTCOIN (Solana) Bottom reversal, opp 67, checks 5/6, stop 23% away, upside 69%; volume fading.
+Full scan 23:28 Brisbane: 36 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.25x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: JELLYJELLY (Single holder ownership), TRUMP (Top 10 holders high ownership), PONS (top 10 wallets hold 52.2% (gate 30%)), ACT (Top 10 holders high ownership), SPCX (Mint Authority still enabled), $WIF (top 10 wallets hold 41.7% (gate 30%)).
+Removed for token safety: JELLYJELLY (Single holder ownership), TRUMP (Top 10 holders high ownership), SPCX (Mint Authority still enabled), $WIF (top 10 wallets hold 41.7% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
