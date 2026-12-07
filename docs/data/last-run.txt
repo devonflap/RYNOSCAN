@@ -1,4 +1,5 @@
-Full scan 03:30 Brisbane: 39 scanned, 31 scored, 0 above 65. On-chain volume Strong (1.19x 7-day avg).
+Full scan 04:29 Brisbane: 38 scanned, 30 scored, 1 above 65. On-chain volume Strong (1.29x 7-day avg).
+NEW watch: MOW (Robinhood) Bottom reversal, opp 73, checks 5/6, stop 16.2% away, upside 48.5%; no socials/website listed.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: TRUMP (Top 10 holders high ownership), JELLYJELLY (Single holder ownership), BONK (top 10 wallets hold 40.8% (gate 30%)), AVA (Top 10 holders high ownership), $WIF (top 10 wallets hold 41.7% (gate 30%)).
+Removed for token safety: TRUMP (Top 10 holders high ownership), JELLYJELLY (Single holder ownership), ANT (Mint Authority still enabled), AVA (Top 10 holders high ownership), USELESS (top 10 wallets hold 39.7% (gate 30%)), $WIF (top 10 wallets hold 41.7% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
