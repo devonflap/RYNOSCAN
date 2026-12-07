@@ -1,1 +1,1 @@
-[]
+[{"id":"ROB:TTEQ","coin":"TTEQ","chain":"Robinhood","pool":"0x59848647aff854d7ea97a9ff955653da178e8677","token":"0x80e10255a83b257f5a8674d363f547842aa53b8e","signal":"No trade","liquidity":235099,"rug":"warn","at":"2026-12-07T15:23:14Z","zoneLow":30.0932,"zoneHigh":34.7515,"stop":22.5675,"tp1":65.7401,"tp2":97.0584,"tp3":128.377,"rr2":6.56,"riskPct":30.4,"volDay":"Strong","opp":74,"expireH":48}]
