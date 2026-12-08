@@ -1,7 +1,3 @@
-Full scan 18:31 Brisbane: 37 scanned, 28 scored, 5 above 65. On-chain volume Strong (1.17x 7-day avg).
-NEW watch: MEME (Robinhood) Breakout retest, opp 75, checks 5/6, stop null% away, upside null%; volume fading.
-NEW watch: POIS (Solana) Breakout retest, opp 70, checks 4/6, stop 28.7% away, upside 155.9%; volume fading; weak last 6h.
-NEW watch: GLDSTN (Robinhood) Inverse H&S, opp 68, checks 6/6, stop 7.5% away, upside 22.5%.
+Hourly refresh 19:14 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (1.17x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), TRUMP (Top 10 holders high ownership), USELESS (top 10 wallets hold 39.7% (gate 30%)), BP (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
