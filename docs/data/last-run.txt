@@ -1,3 +1,5 @@
-Hourly refresh 20:13 Brisbane: 3 tracked coins refreshed, 3 scored, 2 above 65. On-chain volume Strong (1.17x 7-day avg).
+Full scan 21:30 Brisbane: 42 scanned, 30 scored, 1 above 65. On-chain volume Strong (1.19x 7-day avg).
+NEW watch: JOB (Solana) Breakout retest, opp 83, checks 6/6, stop 23% away, upside 108%.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: ANSEM (Single holder ownership), ANT (Mint Authority still enabled), TRUMP (Top 10 holders high ownership), BOME (Single holder ownership), USELESS (top 10 wallets hold 38.5% (gate 30%)), SPCXX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
