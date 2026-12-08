@@ -1,4 +1,7 @@
-Full scan 13:27 Brisbane: 33 scanned, 28 scored, 2 above 65. On-chain volume Strong (1.17x 7-day avg).
+Full scan 14:27 Brisbane: 34 scanned, 28 scored, 4 above 65. On-chain volume Strong (1.18x 7-day avg).
+NEW watch: CATE (Solana) Base breakout, opp 79, checks 6/6, stop 20.3% away, upside 60.9%.
+NEW watch: STONK (Solana) Inverse H&S, opp 77, checks 4/6, stop 24.7% away, upside 55%; more sellers than buyers in the last hour; volume fading.
+NEW watch: JOB (Solana) Breakout retest, opp 76, checks 5/6, stop 19% away, upside 120.2%; weak last 6h.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), PONS (top 10 wallets hold 52.2% (gate 30%)), ANT (Mint Authority still enabled), CASHCAT (top 10 wallets hold 38% (gate 30%)), QTC (Mint Authority still enabled), AVA (Top 10 holders high ownership).
+Removed for token safety: PONS (top 10 wallets hold 52.2% (gate 30%)), ANSEM (Single holder ownership), TRUMP (Top 10 holders high ownership), USELESS (top 10 wallets hold 39.7% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
