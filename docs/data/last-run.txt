@@ -1,5 +1,3 @@
-Full scan 06:30 Brisbane: 40 scanned, 32 scored, 4 above 65. On-chain volume Normal (1.07x 7-day avg).
-NEW watch: CATE (Solana) Base breakout, opp 79, checks 6/6, stop 21.5% away, upside 64.5%.
+Hourly refresh 07:13 Brisbane: 4 tracked coins refreshed, 4 scored, 3 above 65. On-chain volume Normal (1.07x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ACT (Top 10 holders high ownership), FRONTIER (Mint Authority still enabled), SPCX (Mint Authority still enabled), AVA (Top 10 holders high ownership), BAN (Single holder ownership), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
