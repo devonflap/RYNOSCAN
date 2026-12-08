@@ -1,5 +1,7 @@
-Full scan 21:30 Brisbane: 42 scanned, 30 scored, 1 above 65. On-chain volume Strong (1.19x 7-day avg).
-NEW watch: JOB (Solana) Breakout retest, opp 83, checks 6/6, stop 23% away, upside 108%.
+Full scan 22:31 Brisbane: 40 scanned, 29 scored, 4 above 65. On-chain volume Normal (1.06x 7-day avg).
+NEW watch: POIS (Solana) Breakout retest, opp 77, checks 5/6, stop 34.2% away, upside 134%; volume fading.
+NEW watch: STONK (Solana) Liquidity sweep reclaim, opp 73, checks 5/6, stop 30.6% away, upside 91.9%; volume fading.
+NEW watch: MEME (Robinhood) Breakout retest, opp 68, checks 4/6, stop null% away, upside null%; more sellers than buyers in the last hour; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), ANT (Mint Authority still enabled), TRUMP (Top 10 holders high ownership), BOME (Single holder ownership), USELESS (top 10 wallets hold 38.5% (gate 30%)), SPCXX (Mint Authority still enabled).
+Removed for token safety: ANSEM (Single holder ownership), USELESS (top 10 wallets hold 38.5% (gate 30%)), AVA (Top 10 holders high ownership), TRUMP (Top 10 holders high ownership), NET (owner can mint more), BP (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
