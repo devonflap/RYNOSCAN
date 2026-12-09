@@ -1,5 +1,5 @@
-Full scan 18:32 Brisbane: 37 scanned, 27 scored, 3 above 65. On-chain volume Normal (0.98x 7-day avg).
-NEW watch: STONK (Solana) Liquidity sweep reclaim, opp 76, checks 6/6, stop 25.8% away, upside 77.3%.
+Full scan 19:29 Brisbane: 36 scanned, 26 scored, 3 above 65. On-chain volume Normal (0.97x 7-day avg).
+NEW watch: MOW (Robinhood) Inverse H&S, opp 73, checks 5/6, stop 5% away, upside 18.9%; no socials/website listed.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: USELESS (top 10 wallets hold 38.5% (gate 30%)), CARDS (Top 10 holders high ownership), TRUMP (Top 10 holders high ownership), SPCX (Mint Authority still enabled), FARTCOIN (top 10 wallets hold 31% (gate 30%)).
+Removed for token safety: USELESS (top 10 wallets hold 38.5% (gate 30%)), CARDS (Top 10 holders high ownership), TRUMP (Top 10 holders high ownership), SPCX (Mint Authority still enabled), AVA (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
