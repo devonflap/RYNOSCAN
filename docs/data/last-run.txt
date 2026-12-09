@@ -1,3 +1,5 @@
-Hourly refresh 17:11 Brisbane: 3 tracked coins refreshed, 3 scored, 3 above 65. On-chain volume Normal (1.02x 7-day avg).
+Full scan 18:32 Brisbane: 37 scanned, 27 scored, 3 above 65. On-chain volume Normal (0.98x 7-day avg).
+NEW watch: STONK (Solana) Liquidity sweep reclaim, opp 76, checks 6/6, stop 25.8% away, upside 77.3%.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: USELESS (top 10 wallets hold 38.5% (gate 30%)), CARDS (Top 10 holders high ownership), TRUMP (Top 10 holders high ownership), SPCX (Mint Authority still enabled), FARTCOIN (top 10 wallets hold 31% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
