@@ -1,3 +1,4 @@
-Hourly refresh 21:12 Brisbane: 3 tracked coins refreshed, 3 scored, 3 above 65. On-chain volume Normal (0.97x 7-day avg).
+Full scan 22:27 Brisbane: 31 scanned, 22 scored, 2 above 65. On-chain volume Normal (0.97x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: USELESS (top 10 wallets hold 39.5% (gate 30%)), ACT (Top 10 holders high ownership), CARDS (Top 10 holders high ownership), VINE (top 10 wallets hold 41.8% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
