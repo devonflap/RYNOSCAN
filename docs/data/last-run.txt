@@ -1,5 +1,4 @@
-Full scan 16:30 Brisbane: 42 scanned, 33 scored, 1 above 65. On-chain volume Strong (1.25x 7-day avg).
-NEW watch: CHUMP (Robinhood) Double bottom, opp 67, checks 5/6, stop 51.8% away, upside 155.4%; volume fading.
+Full scan 17:27 Brisbane: 42 scanned, 35 scored, 1 above 65. On-chain volume Strong (1.23x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
 Removed for token safety: FARTCOIN (top 10 wallets hold 31% (gate 30%)), BAN (Single holder ownership), SPCX (Mint Authority still enabled), VINE (top 10 wallets hold 41.8% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
