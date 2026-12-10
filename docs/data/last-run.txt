@@ -1,5 +1,5 @@
-Full scan 07:29 Brisbane: 42 scanned, 34 scored, 2 above 65. On-chain volume Strong (1.36x 7-day avg).
-NEW watch: CATE (Solana) Breakout retest, opp 68, checks 5/6, stop 7.9% away, upside 40.9%; more sellers than buyers in the last hour.
+Full scan 08:26 Brisbane: 38 scanned, 29 scored, 3 above 65. On-chain volume Strong (1.31x 7-day avg).
+NEW watch: CLAUDIA (Solana) Breakout retest, opp 67, checks 5/6, stop 21.3% away, upside 88.7%; volume fading.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), JELLYJELLY (Top 10 holders high ownership), CHILLGUY (top 10 wallets hold 51% (gate 30%)).
+Removed for token safety: ANSEM (Single holder ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
