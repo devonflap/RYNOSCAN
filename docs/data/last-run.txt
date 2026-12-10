@@ -1,4 +1,5 @@
-Full scan 00:28 Brisbane: 44 scanned, 37 scored, 1 above 65. On-chain volume Strong (1.36x 7-day avg).
+Full scan 01:27 Brisbane: 39 scanned, 32 scored, 3 above 65. On-chain volume Strong (2.01x 7-day avg).
+NEW watch: JOB (Solana) Bottom reversal, opp 76, checks 6/6, stop 15.3% away, upside 135.5%.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANT (Mint Authority still enabled), AGENC (top 10 wallets hold 50.3% (gate 30%)), MU (Mint Authority still enabled), $WIF (top 10 wallets hold 41.8% (gate 30%)).
+Removed for token safety: AGENC (top 10 wallets hold 50.3% (gate 30%)), SPCXX (Mint Authority still enabled), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
