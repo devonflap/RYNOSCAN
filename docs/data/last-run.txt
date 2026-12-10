@@ -1,6 +1,4 @@
-Full scan 18:27 Brisbane: 42 scanned, 34 scored, 2 above 65. On-chain volume Strong (1.29x 7-day avg).
-NEW watch: CLAUDIA (Solana) Breakout retest, opp 70, checks 5/6, stop 22.8% away, upside 93.1%; volume fading.
-NEW watch: MOW (Robinhood) Bottom reversal, opp 67, checks 5/6, stop 8.9% away, upside 26.8%; no socials/website listed.
+Full scan 19:29 Brisbane: 46 scanned, 36 scored, 1 above 65. On-chain volume Strong (1.28x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: BAN (Single holder ownership), $WIF (top 10 wallets hold 41.8% (gate 30%)), FARTCOIN (top 10 wallets hold 30.6% (gate 30%)), AGENC (top 10 wallets hold 50.3% (gate 30%)).
+Removed for token safety: BAN (Single holder ownership), $WIF (top 10 wallets hold 41.8% (gate 30%)), AGENC (top 10 wallets hold 50.3% (gate 30%)), VINE (top 10 wallets hold 41.8% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
