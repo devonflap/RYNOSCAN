@@ -1,6 +1,4 @@
-Full scan 10:29 Brisbane: 41 scanned, 33 scored, 4 above 65. On-chain volume Below normal (0.84x 7-day avg).
+Hourly refresh 11:11 Brisbane: 4 tracked coins refreshed, 4 scored, 2 above 65. On-chain volume Below normal (0.84x 7-day avg).
 On-chain volume is weak today, so keep trades at none or minimum.
-NEW watch: CHUMP (Robinhood) Double bottom, opp 74, checks 6/6, stop 51.2% away, upside 153.5%.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SPCX (Mint Authority still enabled), BP (Mint Authority still enabled), ACT (Top 10 holders high ownership), ANSEM (Single holder ownership), VINE (top 10 wallets hold 41.8% (gate 30%)), FARTCOIN (top 10 wallets hold 31% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
