@@ -1,4 +1,4 @@
-Full scan 14:30 Brisbane: 47 scanned, 37 scored, 1 above 65. On-chain volume Strong (1.17x 7-day avg).
+Full scan 15:30 Brisbane: 45 scanned, 35 scored, 2 above 65. On-chain volume Strong (1.2x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: BAN (Single holder ownership), SPCX (Mint Authority still enabled), MU (Mint Authority still enabled), VINE (top 10 wallets hold 41.8% (gate 30%)), ACT (Top 10 holders high ownership), ANSEM (Single holder ownership).
+Removed for token safety: SPCX (Mint Authority still enabled), FARTCOIN (top 10 wallets hold 31% (gate 30%)), BAN (Single holder ownership), VINE (top 10 wallets hold 41.8% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
