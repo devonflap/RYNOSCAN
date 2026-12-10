@@ -1,5 +1,3 @@
-Full scan 08:26 Brisbane: 38 scanned, 29 scored, 3 above 65. On-chain volume Strong (1.31x 7-day avg).
-NEW watch: CLAUDIA (Solana) Breakout retest, opp 67, checks 5/6, stop 21.3% away, upside 88.7%; volume fading.
+Hourly refresh 09:11 Brisbane: 3 tracked coins refreshed, 3 scored, 2 above 65. On-chain volume Strong (1.31x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
