@@ -1,5 +1,4 @@
-Full scan 22:30 Brisbane: 45 scanned, 36 scored, 2 above 65. On-chain volume Strong (1.31x 7-day avg).
-NEW watch: CLAUDIA (Solana) Breakout retest, opp 72, checks 4/6, stop 20.1% away, upside 96.9%; volume fading; weak last 6h.
+Full scan 23:29 Brisbane: 47 scanned, 36 scored, 1 above 65. On-chain volume Strong (1.26x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANT (Mint Authority still enabled), AGENC (top 10 wallets hold 50.3% (gate 30%)), $WIF (top 10 wallets hold 41.8% (gate 30%)).
+Removed for token safety: ANT (Mint Authority still enabled), AGENC (top 10 wallets hold 50.3% (gate 30%)), FARTCOIN (top 10 wallets hold 30.6% (gate 30%)), BP (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
