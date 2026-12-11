@@ -1,4 +1,6 @@
-Full scan 01:27 Brisbane: 37 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.27x 7-day avg).
-Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), MU (Mint Authority still enabled), SPCX (Mint Authority still enabled).
+Full scan 02:27 Brisbane: 36 scanned, 26 scored, 4 above 65. On-chain volume Strong (1.27x 7-day avg).
+NEW bid-ready: TTEQ (Robinhood) Falling wedge, opp 71, checks 5/6, stop 7.4% away, upside 22.2%. Entry 33.298-34.112, stop 31.21, TP 36.2 / 38.694 / 41.189.
+NEW watch: STONK (Solana) Bottom reversal, opp 68, checks 6/6, stop 7.1% away, upside 40.8%.
+Market: SOL neutral, ETH neutral.
+Removed for token safety: ANSEM (Single holder ownership), MU (Mint Authority still enabled), PENGUIN (top 10 wallets hold 34% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
