@@ -1,3 +1,4 @@
-Hourly refresh 03:11 Brisbane: 5 tracked coins refreshed, 5 scored, 4 above 65. On-chain volume Strong (1.27x 7-day avg).
+Hourly refresh 04:12 Brisbane: 5 tracked coins refreshed, 5 scored, 1 above 65. On-chain volume Strong (1.27x 7-day avg).
+No longer bid-ready: TTEQ (Robinhood).
 Market: SOL neutral, ETH neutral.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
