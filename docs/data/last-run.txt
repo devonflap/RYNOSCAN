@@ -1,6 +1,3 @@
-Full scan 10:29 Brisbane: 40 scanned, 30 scored, 3 above 65. On-chain volume Strong (1.23x 7-day avg).
-NEW watch: STONK (Solana) Breakout retest, opp 76, checks 6/6, stop 23.1% away, upside 69.4%.
-NEW watch: TRIPLET (Solana) Breakout retest, opp 67, checks 4/6, stop 23.3% away, upside 69.8%; volume fading; weak last 6h.
+Hourly refresh 11:11 Brisbane: 3 tracked coins refreshed, 3 scored, 2 above 65. On-chain volume Strong (1.23x 7-day avg).
 Market: SOL neutral, ETH neutral.
-Removed for token safety: AGENC (top 10 wallets hold 50.3% (gate 30%)), ANT (Mint Authority still enabled), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
