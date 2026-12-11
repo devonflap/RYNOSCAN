@@ -1,4 +1,4 @@
-Full scan 23:28 Brisbane: 38 scanned, 28 scored, 1 above 65. On-chain volume Strong (1.29x 7-day avg).
+Full scan 00:26 Brisbane: 39 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.24x 7-day avg).
 Market: SOL neutral, ETH neutral.
 Removed for token safety: ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
