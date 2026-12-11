@@ -1,3 +1,4 @@
-Hourly refresh 11:11 Brisbane: 3 tracked coins refreshed, 3 scored, 2 above 65. On-chain volume Strong (1.23x 7-day avg).
+Full scan 12:30 Brisbane: 42 scanned, 32 scored, 1 above 65. On-chain volume Normal (1.13x 7-day avg).
 Market: SOL neutral, ETH neutral.
+Removed for token safety: ANT (Mint Authority still enabled), AGENC (top 10 wallets hold 50.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
