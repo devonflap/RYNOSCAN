@@ -1,4 +1,4 @@
-Full scan 00:26 Brisbane: 39 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.24x 7-day avg).
-Market: SOL neutral, ETH neutral.
-Removed for token safety: ANSEM (Single holder ownership).
+Full scan 01:27 Brisbane: 37 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.27x 7-day avg).
+Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
+Removed for token safety: ANSEM (Single holder ownership), MU (Mint Authority still enabled), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
