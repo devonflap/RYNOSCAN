@@ -1,3 +1,4 @@
-Full scan 08:27 Brisbane: 33 scanned, 24 scored, 0 above 65. On-chain volume Strong (1.36x 7-day avg).
+Full scan 09:29 Brisbane: 40 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.29x 7-day avg).
 Market: SOL neutral, ETH neutral.
+Removed for token safety: PSOL (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
