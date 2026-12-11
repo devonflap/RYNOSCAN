@@ -1,4 +1,6 @@
-Full scan 12:30 Brisbane: 42 scanned, 32 scored, 1 above 65. On-chain volume Normal (1.13x 7-day avg).
+Full scan 13:30 Brisbane: 44 scanned, 33 scored, 3 above 65. On-chain volume Normal (1.11x 7-day avg).
+NEW bid-ready: TROLL (Solana) Falling wedge, opp 79, checks 5/6, stop 5.5% away, upside 32.9%. Entry 0.019602-0.020047, stop 0.018736, TP 0.021918 / 0.023609 / 0.026345.
+NEW watch: STONK (Solana) Breakout retest, opp 69, checks 5/6, stop 23.1% away, upside 69.4%; weak last 6h.
 Market: SOL neutral, ETH neutral.
-Removed for token safety: ANT (Mint Authority still enabled), AGENC (top 10 wallets hold 50.3% (gate 30%)).
+Removed for token safety: AGENC (top 10 wallets hold 50.3% (gate 30%)), ANT (Mint Authority still enabled), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
