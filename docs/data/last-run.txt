@@ -1,4 +1,4 @@
-Full scan 06:25 Brisbane: 35 scanned, 25 scored, 0 above 65. On-chain volume Strong (1.29x 7-day avg).
-Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANT (Mint Authority still enabled), PENGUIN (top 10 wallets hold 34% (gate 30%)).
+Full scan 07:26 Brisbane: 36 scanned, 26 scored, 2 above 65. On-chain volume Strong (1.31x 7-day avg).
+Market: SOL neutral, ETH neutral.
+Removed for token safety: ANT (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
