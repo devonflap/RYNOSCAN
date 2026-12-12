@@ -1,4 +1,4 @@
-Full scan 00:27 Brisbane: 36 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.19x 7-day avg).
+Full scan 01:28 Brisbane: 37 scanned, 29 scored, 1 above 65. On-chain volume Normal (0.98x 7-day avg).
 Market: SOL neutral, ETH neutral.
-Removed for token safety: DOOD (Single holder ownership), OPENAI (Mint Authority still enabled), ANSEM (Single holder ownership), PONKE (top 10 wallets hold 51.6% (gate 30%)).
+Removed for token safety: OPENAI (Mint Authority still enabled), DOOD (Single holder ownership), ANSEM (Single holder ownership), PONKE (top 10 wallets hold 51.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
