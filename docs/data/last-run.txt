@@ -1,5 +1,4 @@
-Full scan 02:29 Brisbane: 37 scanned, 31 scored, 2 above 65. On-chain volume Normal (0.86x 7-day avg).
-NEW watch: STONK (Solana) Liquidity sweep reclaim, opp 76, checks 6/6, stop 18.4% away, upside 55.1%.
+Full scan 03:27 Brisbane: 38 scanned, 32 scored, 1 above 65. On-chain volume Normal (0.87x 7-day avg).
 Market: SOL neutral, ETH neutral.
-Removed for token safety: PONKE (top 10 wallets hold 51.6% (gate 30%)), OPENAI (Mint Authority still enabled).
+Removed for token safety: PONKE (top 10 wallets hold 51.6% (gate 30%)), OPENAI (Mint Authority still enabled), DOOD (Single holder ownership), ANSEM (Single holder ownership), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
