@@ -1,4 +1,5 @@
-Full scan 09:29 Brisbane: 40 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.29x 7-day avg).
+Full scan 10:28 Brisbane: 40 scanned, 29 scored, 2 above 65. On-chain volume Strong (1.38x 7-day avg).
+NEW watch: STONK (Solana) Bottom reversal, opp 68, checks 6/6, stop 9.1% away, upside 37.3%.
 Market: SOL neutral, ETH neutral.
-Removed for token safety: PSOL (Mint Authority still enabled).
+Removed for token safety: PENGUIN (top 10 wallets hold 34% (gate 30%)), FRONTIER (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
