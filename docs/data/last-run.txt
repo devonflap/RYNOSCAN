@@ -1,6 +1,4 @@
-Full scan 18:27 Brisbane: 36 scanned, 28 scored, 2 above 65. On-chain volume Strong (1.32x 7-day avg).
-No longer bid-ready: STONK (Solana).
-NEW watch: CHUMP (Robinhood) Trend pullback, opp 73, checks 6/6, stop null% away, upside null%.
+Full scan 19:29 Brisbane: 39 scanned, 32 scored, 2 above 65. On-chain volume Strong (1.24x 7-day avg).
 Market: SOL neutral, ETH neutral.
 Removed for token safety: DOOD (Single holder ownership), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
