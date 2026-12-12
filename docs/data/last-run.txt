@@ -1,5 +1,5 @@
-Full scan 15:27 Brisbane: 37 scanned, 29 scored, 2 above 65. On-chain volume Strong (1.44x 7-day avg).
-No longer bid-ready: STONK (Solana).
+Full scan 16:28 Brisbane: 37 scanned, 31 scored, 3 above 65. On-chain volume Strong (1.32x 7-day avg).
+Signal STONK: open, open -0.2R.
 Market: SOL neutral, ETH neutral.
-Removed for token safety: PONKE (top 10 wallets hold 51.6% (gate 30%)), ANSEM (Single holder ownership), CBUCKS (top 10 wallets hold 34% (gate 30%)), ETCHY (top 10 wallets hold 48.7% (gate 30%)).
+Removed for token safety: PONKE (top 10 wallets hold 51.6% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
