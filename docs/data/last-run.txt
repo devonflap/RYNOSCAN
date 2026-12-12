@@ -1,4 +1,7 @@
-Hourly refresh 07:12 Brisbane: 4 tracked coins refreshed, 4 scored, 1 above 65. On-chain volume Below normal (0.79x 7-day avg).
+Full scan 08:30 Brisbane: 39 scanned, 34 scored, 0 above 65. On-chain volume Below normal (0.84x 7-day avg).
 On-chain volume is weak today, so keep trades at none or minimum.
+No longer bid-ready: WALLET (Robinhood).
+Signal WALLET: open, open -0.09R.
 Market: SOL neutral, ETH neutral.
+Removed for token safety: PENGUIN (top 10 wallets hold 33.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
