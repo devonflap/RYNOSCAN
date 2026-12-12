@@ -1,7 +1,5 @@
-Full scan 08:30 Brisbane: 39 scanned, 34 scored, 0 above 65. On-chain volume Below normal (0.84x 7-day avg).
+Full scan 09:31 Brisbane: 38 scanned, 33 scored, 1 above 65. On-chain volume Below normal (0.82x 7-day avg).
 On-chain volume is weak today, so keep trades at none or minimum.
-No longer bid-ready: WALLET (Robinhood).
-Signal WALLET: open, open -0.09R.
 Market: SOL neutral, ETH neutral.
-Removed for token safety: PENGUIN (top 10 wallets hold 33.3% (gate 30%)).
+Removed for token safety: PENGUIN (top 10 wallets hold 33.3% (gate 30%)), PONKE (top 10 wallets hold 51.6% (gate 30%)), USELESS (top 10 wallets hold 39% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
