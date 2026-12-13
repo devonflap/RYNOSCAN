@@ -1,4 +1,4 @@
-Full scan 14:26 Brisbane: 35 scanned, 29 scored, 0 above 65. On-chain volume Normal (0.99x 7-day avg).
+Full scan 15:28 Brisbane: 35 scanned, 28 scored, 1 above 65. On-chain volume Normal (0.9x 7-day avg).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANSEM (Single holder ownership), GIGA (top 10 wallets hold 37.4% (gate 30%)).
+Removed for token safety: ANSEM (Single holder ownership), PONKE (top 10 wallets hold 51% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
