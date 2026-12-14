@@ -1,4 +1,4 @@
-Full scan 11:28 Brisbane: 37 scanned, 30 scored, 2 above 65. On-chain volume Normal (0.99x 7-day avg).
+Full scan 12:27 Brisbane: 33 scanned, 26 scored, 0 above 65. On-chain volume Normal (1.09x 7-day avg).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ACT (Top 10 holders high ownership), GIGA (top 10 wallets hold 37.5% (gate 30%)), PENGUIN (top 10 wallets hold 32.1% (gate 30%)), NET (owner can mint more).
+Removed for token safety: ACT (Top 10 holders high ownership), PENGUIN (top 10 wallets hold 32.1% (gate 30%)), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
