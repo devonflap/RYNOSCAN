@@ -1,3 +1,4 @@
-Hourly refresh 18:13 Brisbane: 4 tracked coins refreshed, 4 scored, 0 above 65. On-chain volume Normal (1.03x 7-day avg).
+Full scan 19:27 Brisbane: 34 scanned, 27 scored, 0 above 65. On-chain volume Strong (1.3x 7-day avg).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
+Removed for token safety: USELESS (top 10 wallets hold 39% (gate 30%)), BIRB (Top 10 holders high ownership), ACT (Top 10 holders high ownership), SNOWBALL (Single holder ownership), ETCHY (top 10 wallets hold 48.3% (gate 30%)), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
