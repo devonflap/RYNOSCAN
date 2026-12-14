@@ -1,4 +1,5 @@
-Full scan 16:28 Brisbane: 34 scanned, 25 scored, 0 above 65. On-chain volume Normal (1.06x 7-day avg).
+Full scan 17:27 Brisbane: 33 scanned, 26 scored, 3 above 65. On-chain volume Normal (1.03x 7-day avg).
+NEW watch: RIZZMAS (Solana) Falling wedge, opp 68, checks 5/6, stop null% away, upside null%; weak last 6h; paid DexScreener boost active (promotion, not organic demand).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ETCHY (top 10 wallets hold 50.5% (gate 30%)), SPCX (Mint Authority still enabled), ACT (Top 10 holders high ownership), USELESS (top 10 wallets hold 39% (gate 30%)).
+Removed for token safety: ETCHY (top 10 wallets hold 48.3% (gate 30%)), SPCX (Mint Authority still enabled), ACT (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
