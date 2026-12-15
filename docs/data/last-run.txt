@@ -1,3 +1,5 @@
-Hourly refresh 20:13 Brisbane: 5 tracked coins refreshed, 4 scored, 2 above 65. On-chain volume Normal (1.12x 7-day avg).
+Full scan 21:28 Brisbane: 36 scanned, 31 scored, 3 above 65. On-chain volume Normal (1.07x 7-day avg).
+NEW watch: TRIPLET (Solana) Breakout retest, opp 86, checks 5/6, stop 16.6% away, upside 84.6%; weak last 6h.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: AGENC (top 10 wallets hold 50.4% (gate 30%)), ACT (Top 10 holders high ownership), USELESS (top 10 wallets hold 38.8% (gate 30%)), NET (owner can mint more), ETCHY (top 10 wallets hold 46.9% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
