@@ -1,4 +1,5 @@
-Full scan 13:28 Brisbane: 42 scanned, 34 scored, 2 above 65. On-chain volume Normal (1.11x 7-day avg).
+Full scan 14:29 Brisbane: 42 scanned, 34 scored, 4 above 65. On-chain volume Normal (1.14x 7-day avg).
+NEW watch: CATE (Solana) Bottom reversal, opp 67, checks 6/6, stop 5.1% away, upside 32.4%.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANT (Mint Authority still enabled), JLP (Mint Authority still enabled), GEOD(SOL) (Mint Authority still enabled).
+Removed for token safety: USELESS (top 10 wallets hold 38.8% (gate 30%)), ETCHY (top 10 wallets hold 48.3% (gate 30%)), BIRB (Top 10 holders high ownership), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
