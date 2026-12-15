@@ -1,5 +1,4 @@
-Full scan 00:28 Brisbane: 38 scanned, 32 scored, 2 above 65. On-chain volume Strong (1.31x 7-day avg).
-NEW watch: NOVAAI (Robinhood) Bottom reversal, opp 79, checks 6/6, stop 26.4% away, upside 79.2%.
+Full scan 01:27 Brisbane: 35 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.42x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: AGENC (top 10 wallets hold 50.4% (gate 30%)), ANSEM (Single holder ownership), ACT (Top 10 holders high ownership), USELESS (top 10 wallets hold 38.8% (gate 30%)), OPENAI (Mint Authority still enabled).
+Removed for token safety: JELLYJELLY (Top 10 holders high ownership), ACT (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.4% (gate 30%)), USELESS (top 10 wallets hold 38.8% (gate 30%)), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
