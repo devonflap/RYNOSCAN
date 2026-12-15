@@ -1,4 +1,4 @@
-Full scan 10:29 Brisbane: 40 scanned, 31 scored, 1 above 65. On-chain volume Strong (1.15x 7-day avg).
+Full scan 11:30 Brisbane: 44 scanned, 36 scored, 2 above 65. On-chain volume Strong (1.15x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ANT (Mint Authority still enabled).
+Removed for token safety: ANT (Mint Authority still enabled), ETCHY (top 10 wallets hold 48.3% (gate 30%)), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
