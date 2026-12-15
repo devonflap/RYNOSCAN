@@ -1,4 +1,4 @@
-Full scan 07:26 Brisbane: 38 scanned, 30 scored, 0 above 65. On-chain volume Strong (1.43x 7-day avg).
+Full scan 08:28 Brisbane: 38 scanned, 30 scored, 0 above 65. On-chain volume Strong (1.5x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: USELESS (top 10 wallets hold 38.8% (gate 30%)), ACT (Top 10 holders high ownership), GTR (Top 10 holders high ownership), PNUT (Single holder ownership), PENGUIN (top 10 wallets hold 31.8% (gate 30%)).
+Removed for token safety: USELESS (top 10 wallets hold 38.8% (gate 30%)), TRUMP (Top 10 holders high ownership), ACT (Top 10 holders high ownership), GTR (Top 10 holders high ownership), OPENAI (Mint Authority still enabled), PNUT (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
