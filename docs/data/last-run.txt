@@ -1,3 +1,4 @@
-Hourly refresh 22:13 Brisbane: 5 tracked coins refreshed, 5 scored, 1 above 65. On-chain volume Normal (1.07x 7-day avg).
+Full scan 23:28 Brisbane: 37 scanned, 31 scored, 1 above 65. On-chain volume Normal (1.1x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
+Removed for token safety: ACT (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.4% (gate 30%)), FARTCOIN (top 10 wallets hold 31.4% (gate 30%)), USELESS (top 10 wallets hold 38.8% (gate 30%)), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
