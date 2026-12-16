@@ -1,5 +1,4 @@
-Full scan 10:26 Brisbane: 34 scanned, 25 scored, 1 above 65. On-chain volume Strong (1.46x 7-day avg).
-NEW watch: JOB (Solana) Falling wedge, opp 77, checks 6/6, stop 70.7% away, upside 212%.
+Full scan 11:26 Brisbane: 34 scanned, 28 scored, 1 above 65. On-chain volume Strong (1.42x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: USELESS (top 10 wallets hold 38.8% (gate 30%)), ACT (Top 10 holders high ownership), GTR (Top 10 holders high ownership), TRUMP (Top 10 holders high ownership), NET (owner can mint more).
+Removed for token safety: USELESS (top 10 wallets hold 38.8% (gate 30%)), ACT (Top 10 holders high ownership), GTR (Top 10 holders high ownership), PNUT (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
