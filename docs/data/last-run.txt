@@ -1,5 +1,4 @@
-Full scan 14:26 Brisbane: 32 scanned, 27 scored, 1 above 65. On-chain volume Strong (1.42x 7-day avg).
-NEW watch: NOVAAI (Robinhood) Bottom reversal, opp 74, checks 6/6, stop 25.3% away, upside 76%.
+Full scan 15:28 Brisbane: 36 scanned, 28 scored, 0 above 65. On-chain volume Strong (1.56x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: USELESS (top 10 wallets hold 38.8% (gate 30%)), PNUT (Single holder ownership), GTR (Top 10 holders high ownership), PENGUIN (top 10 wallets hold 31.8% (gate 30%)).
+Removed for token safety: USELESS (top 10 wallets hold 39% (gate 30%)), ACT (Top 10 holders high ownership), GTR (Top 10 holders high ownership), PNUT (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
