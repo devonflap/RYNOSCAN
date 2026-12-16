@@ -1,4 +1,4 @@
-Full scan 23:28 Brisbane: 36 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.78x 7-day avg).
+Full scan 00:26 Brisbane: 34 scanned, 28 scored, 0 above 65. On-chain volume Strong (1.9x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SPCX (Mint Authority still enabled), CRCLX (Mint Authority still enabled), PENGUIN (top 10 wallets hold 31.8% (gate 30%)), AGENC (top 10 wallets hold 49.3% (gate 30%)), ACT (Top 10 holders high ownership), $WIF (top 10 wallets hold 41.7% (gate 30%)).
+Removed for token safety: ANT (Mint Authority still enabled), SPCX (Mint Authority still enabled), ACT (Top 10 holders high ownership), PENGUIN (top 10 wallets hold 31.8% (gate 30%)), AGENC (top 10 wallets hold 49.3% (gate 30%)), PNUT (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
