@@ -1,4 +1,4 @@
-Full scan 07:27 Brisbane: 35 scanned, 28 scored, 1 above 65. On-chain volume Strong (1.47x 7-day avg).
+Full scan 08:27 Brisbane: 35 scanned, 28 scored, 0 above 65. On-chain volume Strong (1.5x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: USELESS (top 10 wallets hold 39% (gate 30%)), AGENC (top 10 wallets hold 49.3% (gate 30%)), ACT (Top 10 holders high ownership), PENGUIN (top 10 wallets hold 33.1% (gate 30%)), TETSUO (top 10 wallets hold 40% (gate 30%)).
+Removed for token safety: ACT (Top 10 holders high ownership), USELESS (top 10 wallets hold 39% (gate 30%)), AGENC (top 10 wallets hold 49.3% (gate 30%)), PENGUIN (top 10 wallets hold 33.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
