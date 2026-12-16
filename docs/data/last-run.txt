@@ -1,4 +1,5 @@
-Full scan 02:27 Brisbane: 36 scanned, 29 scored, 0 above 65. On-chain volume Strong (1.31x 7-day avg).
+Full scan 03:26 Brisbane: 35 scanned, 28 scored, 2 above 65. On-chain volume Strong (1.36x 7-day avg).
+NEW watch: CATE (Solana) Bottom reversal, opp 66, checks 6/6, stop 5% away, upside 36.5%.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: ACT (Top 10 holders high ownership), MU (Mint Authority still enabled), ANT (Mint Authority still enabled), PNUT (Single holder ownership), AGENC (top 10 wallets hold 49.3% (gate 30%)), PENGUIN (top 10 wallets hold 33.1% (gate 30%)).
+Removed for token safety: MU (Mint Authority still enabled), ACT (Top 10 holders high ownership), ANT (Mint Authority still enabled), PNUT (Single holder ownership), AGENC (top 10 wallets hold 49.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
