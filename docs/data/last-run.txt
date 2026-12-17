@@ -1,4 +1,4 @@
-Full scan 17:28 Brisbane: 39 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.57x 7-day avg).
+Full scan 18:28 Brisbane: 39 scanned, 30 scored, 0 above 65. On-chain volume Strong (1.51x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SKYNET (top 10 wallets hold 31.2% (gate 30%)), PENGUIN (top 10 wallets hold 33.1% (gate 30%)), ETCHY (top 10 wallets hold 49.1% (gate 30%)).
+Removed for token safety: PENGUIN (top 10 wallets hold 33.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
