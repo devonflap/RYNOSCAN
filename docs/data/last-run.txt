@@ -1,5 +1,4 @@
-Full scan 01:29 Brisbane: 39 scanned, 33 scored, 1 above 65. On-chain volume Strong (1.2x 7-day avg).
-NEW watch: STONK (Solana) Bottom reversal, opp 68, checks 5/6, stop 22.7% away, upside 68.2%; volume fading.
+Full scan 02:29 Brisbane: 41 scanned, 35 scored, 4 above 65. On-chain volume Strong (1.2x 7-day avg).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: AGENC (top 10 wallets hold 50.5% (gate 30%)), USELESS (top 10 wallets hold 39.1% (gate 30%)), CARDS (Top 10 holders high ownership).
+Removed for token safety: FARTCOIN (top 10 wallets hold 31.3% (gate 30%)), AGENC (top 10 wallets hold 50.5% (gate 30%)), USELESS (top 10 wallets hold 39.1% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), TETSUO (top 10 wallets hold 40% (gate 30%)), PENGUIN (top 10 wallets hold 32.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
