@@ -1,4 +1,6 @@
-Full scan 11:29 Brisbane: 42 scanned, 35 scored, 1 above 65. On-chain volume Strong (1.51x 7-day avg).
+Full scan 12:29 Brisbane: 42 scanned, 35 scored, 2 above 65. On-chain volume Strong (1.52x 7-day avg).
+NEW watch: CATE (Solana) Liquidity sweep reclaim, opp 73, checks 6/6, stop 6.2% away, upside 33.1%.
+NEW watch: CLAUDIA (Solana) Bottom reversal, opp 70, checks 5/6, stop 15.1% away, upside 79.7%; more sellers than buyers in the last hour.
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: CARDS (Top 10 holders high ownership), MU (Mint Authority still enabled), ACT (Top 10 holders high ownership), DBR (top 10 wallets hold 82.3% (gate 30%)), PENGUIN (top 10 wallets hold 33.1% (gate 30%)).
+Removed for token safety: ACT (Top 10 holders high ownership), CARDS (Top 10 holders high ownership), PENGUIN (top 10 wallets hold 33.1% (gate 30%)), HSOL (Mint Authority still enabled), ETCHY (top 10 wallets hold 49.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
