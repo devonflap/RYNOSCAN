@@ -1,4 +1,4 @@
-Full scan 07:28 Brisbane: 38 scanned, 32 scored, 0 above 65. On-chain volume Strong (1.16x 7-day avg).
+Full scan 08:28 Brisbane: 40 scanned, 35 scored, 1 above 65. On-chain volume Strong (1.23x 7-day avg).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SKHY (Mint Authority still enabled), USELESS (top 10 wallets hold 39.1% (gate 30%)), ACT (Top 10 holders high ownership), $WIF (top 10 wallets hold 43.4% (gate 30%)).
+Removed for token safety: SKHY (Mint Authority still enabled), USELESS (top 10 wallets hold 39.1% (gate 30%)), BONK (top 10 wallets hold 40.6% (gate 30%)), ANSEM (Single holder ownership), $WIF (top 10 wallets hold 43.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
