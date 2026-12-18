@@ -1,5 +1,4 @@
-Full scan 21:28 Brisbane: 42 scanned, 34 scored, 2 above 65. On-chain volume Strong (2.23x 7-day avg).
-NEW watch: MOW (Robinhood) Bottom reversal, opp 69, checks 5/6, stop 89% away, upside 266.9%; no socials/website listed.
+Full scan 22:30 Brisbane: 42 scanned, 37 scored, 2 above 65. On-chain volume Strong (1.97x 7-day avg).
 Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: AGENC (top 10 wallets hold 50.5% (gate 30%)), USELESS (top 10 wallets hold 39.2% (gate 30%)), BAN (Single holder ownership), ANSEM (Single holder ownership).
+Removed for token safety: OPENAI (Mint Authority still enabled), BAN (Single holder ownership), USELESS (top 10 wallets hold 39.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
