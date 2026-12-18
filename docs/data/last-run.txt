@@ -1,4 +1,5 @@
-Hourly refresh 01:12 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (2.13x 7-day avg).
-NEW watch: CHUMP (Robinhood) Bottom reversal, opp 76, checks 6/6, stop 11.9% away, upside 91.5%.
+Full scan 02:30 Brisbane: 38 scanned, 29 scored, 3 above 65. On-chain volume Strong (1.83x 7-day avg).
+NEW watch: MOW (Robinhood) Inverse H&S, opp 72, checks 5/6, stop 89.6% away, upside 268.7%; no socials/website listed.
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
+Removed for token safety: BONK (top 10 wallets hold 40.6% (gate 30%)), SKHY (Mint Authority still enabled), AGENC (top 10 wallets hold 50.1% (gate 30%)), USELESS (top 10 wallets hold 39.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
