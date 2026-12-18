@@ -1,4 +1,4 @@
-Full scan 00:28 Brisbane: 38 scanned, 30 scored, 3 above 65. On-chain volume Strong (2.13x 7-day avg).
-Market: SOL risk-off, ETH risk-off. Reversals fail more often in a falling market, so size down.
-Removed for token safety: OPENAI (Mint Authority still enabled), USELESS (top 10 wallets hold 39.2% (gate 30%)).
+Hourly refresh 01:12 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (2.13x 7-day avg).
+NEW watch: CHUMP (Robinhood) Bottom reversal, opp 76, checks 6/6, stop 11.9% away, upside 91.5%.
+Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
