@@ -1,6 +1,6 @@
-Full scan 13:30 Brisbane: 39 scanned, 36 scored, 5 above 65. On-chain volume Strong (1.25x 7-day avg).
-NEW bid-ready: WALLET (Robinhood) Cup & handle, opp 80, checks 5/6, stop 33.6% away, upside 100.9%. Entry 0.014986-0.015475, stop 0.010106, TP 0.020354 / 0.025478 / 0.030602.
-NEW watch: MOW (Robinhood) Inverse H&S, opp 71, checks 4/6, stop 89.5% away, upside 268.5%; volume fading; no socials/website listed.
+Hourly refresh 14:12 Brisbane: 6 tracked coins refreshed, 6 scored, 3 above 65. On-chain volume Strong (1.25x 7-day avg).
+NEW bid-ready: CATE (Solana) Double bottom, opp 73, checks 5/6, stop 15.2% away, upside 45.5%. Entry 0.018124-0.018572, stop 0.015565, TP 0.021131 / 0.023915 / 0.026698.
+No longer bid-ready: WALLET (Robinhood).
+NEW watch: STONK (Solana) Inverse H&S, opp 66, checks 5/6, stop 31.8% away, upside 95.5%; volume fading.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: JELLYJELLY (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 36.4% (gate 30%)), AGENC (top 10 wallets hold 50.1% (gate 30%)), ANSEM (Single holder ownership), PONS (top 10 wallets hold 53.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
