@@ -1,3 +1,5 @@
-Hourly refresh 07:12 Brisbane: 7 tracked coins refreshed, 7 scored, 1 above 65. On-chain volume Strong (1.46x 7-day avg).
+Full scan 08:26 Brisbane: 38 scanned, 36 scored, 2 above 65. On-chain volume Strong (1.58x 7-day avg).
+Signal WALLET: time exit (7 days), result 0.06R.
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: AGENC (top 10 wallets hold 50.1% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 36.4% (gate 30%)), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
