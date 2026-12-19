@@ -1,5 +1,4 @@
-Hourly refresh 11:12 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (1.17x 7-day avg).
-No longer bid-ready: WALLET (Robinhood).
-Signal CATE: open, open 0R.
+Hourly refresh 12:13 Brisbane: 4 tracked coins refreshed, 4 scored, 2 above 65. On-chain volume Strong (1.17x 7-day avg).
+No longer bid-ready: CATE (Solana).
 Market: SOL neutral, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
