@@ -1,3 +1,6 @@
-Hourly refresh 09:12 Brisbane: 5 tracked coins refreshed, 5 scored, 2 above 65. On-chain volume Strong (1.48x 7-day avg).
-Market: SOL neutral, ETH neutral.
+Full scan 10:29 Brisbane: 39 scanned, 35 scored, 4 above 65. On-chain volume Strong (1.17x 7-day avg).
+NEW bid-ready: CATE (Solana) Falling wedge, opp 74, checks 5/6, stop 10.7% away, upside 26.7%. Entry 0.017241-0.017667, stop 0.015587, TP 0.019321 / 0.019779 / 0.022107.
+NEW bid-ready: WALLET (Robinhood) Cup & handle, opp 73, checks 4/6, stop 33.6% away, upside 100.9%. Entry 0.014986-0.015475, stop 0.010106, TP 0.020354 / 0.025478 / 0.030602.
+Market: SOL neutral, ETH risk-on.
+Removed for token safety: CASHCAT (top 10 wallets hold 36.4% (gate 30%)), AGENC (top 10 wallets hold 50.1% (gate 30%)), ANSEM (Single holder ownership), PONS (top 10 wallets hold 53.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.

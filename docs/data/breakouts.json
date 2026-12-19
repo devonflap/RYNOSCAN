@@ -1,1 +1,1 @@
-[]
+[{"id":"ROB:CHUMP","coin":"CHUMP","chain":"Robinhood","pool":"0x714442e9a611f8561a7df108d6d925132937cfb8","token":"0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b","signal":"Watch","liquidity":214224,"rug":"warn","at":"2026-12-19T00:23:19Z","zoneLow":0.00130446,"zoneHigh":0.00147014,"stop":0.00115587,"tp1":0.00216302,"tp2":0.00295004,"tp3":0.00373706,"rr2":6.75,"riskPct":16.7,"volDay":"Strong","opp":61,"expireH":48}]
