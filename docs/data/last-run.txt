@@ -1,3 +1,8 @@
-Hourly refresh 01:13 Brisbane: 6 tracked coins refreshed, 6 scored, 5 above 65. On-chain volume Strong (1.38x 7-day avg).
+Full scan 02:29 Brisbane: 41 scanned, 37 scored, 6 above 65. On-chain volume Strong (1.34x 7-day avg).
+NEW watch: CLAUDIA (Solana) Trend pullback, opp 74, checks 5/6, stop 34.6% away, upside 103.8%; volume fading.
+NEW watch: PINO (Solana) Breakout retest, opp 73, checks 5/6, stop null% away, upside null%; weak last 6h.
+NEW watch: LAURA (Solana) Breakout retest, opp 69, checks 3/6, stop null% away, upside null%; volume figures disagree; volume fading; weak last 6h.
+NEW watch: MIHAO (Solana) Double bottom, opp 67, checks 5/6, stop 31.5% away, upside 94.4%; volume fading.
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: PONS (top 10 wallets hold 53.4% (gate 30%)), AGENC (top 10 wallets hold 50.1% (gate 30%)), USELESS (top 10 wallets hold 39.3% (gate 30%)), CASHCAT (top 10 wallets hold 36.4% (gate 30%)), PNUT (top 10 wallets hold 73.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
