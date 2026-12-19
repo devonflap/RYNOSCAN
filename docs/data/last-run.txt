@@ -1,6 +1,4 @@
-Hourly refresh 14:12 Brisbane: 6 tracked coins refreshed, 6 scored, 3 above 65. On-chain volume Strong (1.25x 7-day avg).
-NEW bid-ready: CATE (Solana) Double bottom, opp 73, checks 5/6, stop 15.2% away, upside 45.5%. Entry 0.018124-0.018572, stop 0.015565, TP 0.021131 / 0.023915 / 0.026698.
-No longer bid-ready: WALLET (Robinhood).
-NEW watch: STONK (Solana) Inverse H&S, opp 66, checks 5/6, stop 31.8% away, upside 95.5%; volume fading.
+Hourly refresh 15:11 Brisbane: 4 tracked coins refreshed, 4 scored, 2 above 65. On-chain volume Strong (1.25x 7-day avg).
+No longer bid-ready: CATE (Solana).
 Market: SOL neutral, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
