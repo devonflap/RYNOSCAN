@@ -1,9 +1,6 @@
-Full scan 16:30 Brisbane: 41 scanned, 38 scored, 7 above 65. On-chain volume Strong (1.29x 7-day avg).
-NEW bid-ready: FRONG (Robinhood) Volume breakout, opp 79, checks 6/6, stop 22.8% away, upside 68.5%. Entry 0.00204-0.0020928, stop 0.0015948, TP 0.0025379 / 0.0030095 / 0.003481.
-NEW watch: PINO (Solana) Breakout retest, opp 73, checks 5/6, stop null% away, upside null%; more sellers than buyers in the last hour.
-NEW watch: CLAWDE (Robinhood) Inverse H&S, opp 69, checks 5/6, stop null% away, upside null%; more sellers than buyers in the last hour.
-NEW watch: CHUMP (Robinhood) Breakout retest, opp 68, checks 5/6, stop 16.3% away, upside 109.5%; volume fading.
-Signal STONK: time exit (7 days) (TP1 hit), result 1.22R.
+Hourly refresh 17:12 Brisbane: 9 tracked coins refreshed, 9 scored, 6 above 65. On-chain volume Strong (1.29x 7-day avg).
+NEW watch: CATE (Solana) Double bottom, opp 71, checks 5/6, stop 15.2% away, upside 45.5%; more sellers than buyers in the last hour.
+Signal FRONG: open, open -0.56R.
+Signal CATE: open (TP1 hit), open 0.83R.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: CASHCAT (top 10 wallets hold 36.4% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), USELESS (top 10 wallets hold 39.2% (gate 30%)), PONS (top 10 wallets hold 53.4% (gate 30%)), AGENC (top 10 wallets hold 50.1% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
