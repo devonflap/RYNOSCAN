@@ -1,4 +1,4 @@
-Hourly refresh 23:12 Brisbane: 5 tracked coins refreshed, 5 scored, 4 above 65. On-chain volume Strong (1.62x 7-day avg).
-NEW bid-ready: NOVAAI (Robinhood) Breakout retest, opp 73, checks 5/6, stop 5% away, upside 17.8%. Entry 0.24529-0.24809, stop 0.23436, TP 0.26234 / 0.27317 / 0.2907.
+Hourly refresh 00:12 Brisbane: 5 tracked coins refreshed, 5 scored, 4 above 65. On-chain volume Strong (1.62x 7-day avg).
+Signal STONK: open, open 0.36R.
 Market: SOL risk-on, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
