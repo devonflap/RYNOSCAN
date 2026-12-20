@@ -1,3 +1,4 @@
-Hourly refresh 05:12 Brisbane: 6 tracked coins refreshed, 6 scored, 3 above 65. On-chain volume Strong (1.53x 7-day avg).
+Full scan 06:28 Brisbane: 37 scanned, 33 scored, 2 above 65. On-chain volume Strong (1.24x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: NET (owner can mint more), PONS (top 10 wallets hold 53.6% (gate 30%)), ANSEM (Single holder ownership), PNUT (top 10 wallets hold 74.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
