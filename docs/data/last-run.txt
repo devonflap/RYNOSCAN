@@ -1,4 +1,4 @@
-Hourly refresh 00:12 Brisbane: 5 tracked coins refreshed, 5 scored, 4 above 65. On-chain volume Strong (1.62x 7-day avg).
-Signal STONK: open, open 0.36R.
-Market: SOL risk-on, ETH risk-on.
+Hourly refresh 01:12 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (1.62x 7-day avg).
+No longer bid-ready: NOVAAI (Robinhood).
+Market: SOL neutral, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
