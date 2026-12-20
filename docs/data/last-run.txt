@@ -1,4 +1,5 @@
-Hourly refresh 01:12 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Strong (1.62x 7-day avg).
-No longer bid-ready: NOVAAI (Robinhood).
+Full scan 02:27 Brisbane: 34 scanned, 32 scored, 3 above 65. On-chain volume Strong (1.53x 7-day avg).
+No longer bid-ready: STONK (Solana).
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: PNUT (top 10 wallets hold 73.2% (gate 30%)), PONS (top 10 wallets hold 53.6% (gate 30%)), ANSEM (Single holder ownership), AGENC (top 10 wallets hold 50.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
