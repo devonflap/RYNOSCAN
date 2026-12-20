@@ -1,7 +1,3 @@
-Full scan 14:30 Brisbane: 43 scanned, 36 scored, 6 above 65. On-chain volume Strong (1.66x 7-day avg).
-NEW watch: TWO (Solana) Breakout retest, opp 74, checks 5/6, stop 25.6% away, upside 228.4%; weak last 6h.
-NEW watch: CHUMP (Robinhood) Breakout retest, opp 70, checks 5/6, stop 26.4% away, upside 93.5%; volume fading.
-Signal ORBIO: open, open 0.01R.
+Hourly refresh 15:13 Brisbane: 9 tracked coins refreshed, 9 scored, 3 above 65. On-chain volume Strong (1.66x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: ANSEM (Single holder ownership), JELLYJELLY (Top 10 holders high ownership), USELESS (top 10 wallets hold 39.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
