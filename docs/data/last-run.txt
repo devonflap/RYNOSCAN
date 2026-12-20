@@ -1,5 +1,4 @@
-Hourly refresh 12:15 Brisbane: 8 tracked coins refreshed, 7 scored, 6 above 65. On-chain volume Strong (1.5x 7-day avg).
-No longer bid-ready: ORBIO (Robinhood).
-Signal CATE: waiting for entry.
+Hourly refresh 13:14 Brisbane: 7 tracked coins refreshed, 7 scored, 5 above 65. On-chain volume Strong (1.5x 7-day avg).
+Signal CATE: open (TP1 hit), open 0.34R.
 Market: SOL neutral, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
