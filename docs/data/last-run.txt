@@ -1,4 +1,5 @@
-Hourly refresh 11:13 Brisbane: 9 tracked coins refreshed, 9 scored, 7 above 65. On-chain volume Strong (1.5x 7-day avg).
-NEW bid-ready: ORBIO (Robinhood) Inverse H&S, opp 81, checks 6/6, stop 46.6% away, upside 139.7%. Entry 0.013188-0.0136, stop 0.007155, TP 0.019633 / 0.025872 / 0.032111.
-Market: SOL risk-on, ETH risk-on.
+Hourly refresh 12:15 Brisbane: 8 tracked coins refreshed, 7 scored, 6 above 65. On-chain volume Strong (1.5x 7-day avg).
+No longer bid-ready: ORBIO (Robinhood).
+Signal CATE: waiting for entry.
+Market: SOL neutral, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
