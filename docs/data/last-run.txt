@@ -1,5 +1,5 @@
-Full scan 21:28 Brisbane: 38 scanned, 32 scored, 2 above 65. On-chain volume Strong (1.69x 7-day avg).
-Signal LAURA: stopped out, result -1.08R.
+Full scan 22:26 Brisbane: 38 scanned, 33 scored, 5 above 65. On-chain volume Strong (1.62x 7-day avg).
+NEW bid-ready: STONK (Solana) Breakout retest, opp 73, checks 5/6, stop 6.7% away, upside 13.1%. Entry 0.057131-0.058873, stop 0.054133, TP 0.06187 / 0.061871 / 0.065578.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: USELESS (top 10 wallets hold 39.3% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), PNUT (top 10 wallets hold 73.2% (gate 30%)), ANSEM (Single holder ownership).
+Removed for token safety: AGENC (top 10 wallets hold 50.1% (gate 30%)), USELESS (top 10 wallets hold 39.3% (gate 30%)), PONS (top 10 wallets hold 53.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
