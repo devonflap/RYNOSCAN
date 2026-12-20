@@ -1,3 +1,5 @@
-Hourly refresh 18:12 Brisbane: 5 tracked coins refreshed, 5 scored, 2 above 65. On-chain volume Strong (1.74x 7-day avg).
+Full scan 20:07 Brisbane: 36 scanned, 31 scored, 2 above 65. On-chain volume Strong (1.65x 7-day avg).
+NEW watch: CHUMP (Robinhood) Breakout retest, opp 69, checks 5/6, stop 24.5% away, upside 97.7%; more sellers than buyers in the last hour.
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: USELESS (top 10 wallets hold 39.3% (gate 30%)), JELLYJELLY (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
