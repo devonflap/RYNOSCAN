@@ -1,4 +1,4 @@
-Full scan 06:28 Brisbane: 37 scanned, 33 scored, 2 above 65. On-chain volume Strong (1.24x 7-day avg).
+Full scan 07:27 Brisbane: 36 scanned, 34 scored, 4 above 65. On-chain volume Strong (1.19x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: NET (owner can mint more), PONS (top 10 wallets hold 53.6% (gate 30%)), ANSEM (Single holder ownership), PNUT (top 10 wallets hold 74.4% (gate 30%)).
+Removed for token safety: NET (owner can mint more), PONS (top 10 wallets hold 53.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
