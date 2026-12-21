@@ -1,4 +1,5 @@
-Hourly refresh 11:12 Brisbane: 5 tracked coins refreshed, 4 scored, 2 above 65. On-chain volume Normal (1.07x 7-day avg).
-No longer bid-ready: ORBIO (Robinhood).
+Full scan 12:29 Brisbane: 36 scanned, 33 scored, 3 above 65. On-chain volume Normal (1.05x 7-day avg).
+Signal NOVAAI: open, open -0.31R.
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: OPENAI (Mint Authority still enabled), NET (owner can mint more), PNUT (top 10 wallets hold 74.4% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), PONS (top 10 wallets hold 53.6% (gate 30%)), AGENC (top 10 wallets hold 50% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
