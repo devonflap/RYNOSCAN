@@ -1,4 +1,7 @@
-Hourly refresh 09:12 Brisbane: 7 tracked coins refreshed, 7 scored, 3 above 65. On-chain volume Strong (1.19x 7-day avg).
-Signal FRONG: stopped out, result -1.15R.
+Full scan 10:28 Brisbane: 39 scanned, 37 scored, 5 above 65. On-chain volume Normal (1.07x 7-day avg).
+NEW bid-ready: ORBIO (Robinhood) Breakout retest, opp 68, checks 5/6, stop 11.2% away, upside 33.5%. Entry 0.011844-0.012253, stop 0.010705, TP 0.013392 / 0.014736 / 0.01608.
+NEW watch: AI (Robinhood) Liquidity sweep reclaim, opp 68, checks 5/6, stop null% away, upside null%; more sellers than buyers in the last hour.
+NEW watch: FLOAT (Solana) Trend pullback, opp 68, checks 5/6, stop null% away, upside null%; volume fading.
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: NET (owner can mint more), OPENAI (Mint Authority still enabled), PNUT (top 10 wallets hold 74.4% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), PONS (top 10 wallets hold 53.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
