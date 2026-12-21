@@ -1,4 +1,4 @@
-Full scan 02:24 Brisbane: 32 scanned, 29 scored, 1 above 65. On-chain volume Normal (1.01x 7-day avg).
+Full scan 03:24 Brisbane: 33 scanned, 30 scored, 1 above 65. On-chain volume Normal (1x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: ETCHY (top 10 wallets hold 50.2% (gate 30%)).
+Removed for token safety: JELLYJELLY (Top 10 holders high ownership), NANA (top 10 wallets hold 30.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
