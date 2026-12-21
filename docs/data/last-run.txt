@@ -1,5 +1,6 @@
-Hourly refresh 15:12 Brisbane: 8 tracked coins refreshed, 8 scored, 6 above 65. On-chain volume Normal (1.01x 7-day avg).
-NEW watch: CLAUDIA (Solana) Bottom reversal, opp 70, checks 5/6, stop 10.5% away, upside 72.9%; volume fading.
-Signal MIHAO: open, open -0.19R.
+Hourly refresh 16:12 Brisbane: 8 tracked coins refreshed, 8 scored, 8 above 65. On-chain volume Normal (1.01x 7-day avg).
+NEW bid-ready: NOVAAI (Robinhood) Breakout retest, opp 72, checks 6/6, stop 5% away, upside 17.4%. Entry 0.24553-0.24966, stop 0.23522, TP 0.26234 / 0.27317 / 0.2907.
+No longer bid-ready: MIHAO (Solana).
+NEW watch: STONK (Solana) Breakout retest, opp 67, checks 5/6, stop 7% away, upside 21.1%; volume fading.
 Market: SOL neutral, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
