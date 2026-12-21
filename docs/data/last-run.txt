@@ -1,4 +1,4 @@
-Full scan 01:24 Brisbane: 32 scanned, 27 scored, 1 above 65. On-chain volume Normal (0.95x 7-day avg).
+Full scan 02:24 Brisbane: 32 scanned, 29 scored, 1 above 65. On-chain volume Normal (1.01x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: ANSEM (Single holder ownership), OPENAI (Mint Authority still enabled), SPCX (Mint Authority still enabled), CASHCAT (top 10 wallets hold 36.7% (gate 30%)).
+Removed for token safety: ETCHY (top 10 wallets hold 50.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
