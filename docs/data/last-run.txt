@@ -1,4 +1,7 @@
-Hourly refresh 17:12 Brisbane: 8 tracked coins refreshed, 8 scored, 6 above 65. On-chain volume Normal (1.01x 7-day avg).
-NEW bid-ready: MIHAO (Solana) Breakout retest, opp 89, checks 6/6, stop 26.3% away, upside 78.8%. Entry 0.0036297-0.0038507, stop 0.0027577, TP 0.0047227 / 0.0057053 / 0.0066878.
+Full scan 18:28 Brisbane: 38 scanned, 30 scored, 2 above 65. On-chain volume Normal (1.05x 7-day avg).
+NEW bid-ready: CATE (Solana) Breakout retest, opp 70, checks 5/6, stop 12% away, upside 36.1%. Entry 0.017743-0.018153, stop 0.015791, TP 0.020105 / 0.022263 / 0.02442.
+No longer bid-ready: MIHAO (Solana).
+No longer bid-ready: NOVAAI (Robinhood).
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: PONS (top 10 wallets hold 53.6% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), SPCX (Mint Authority still enabled), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
