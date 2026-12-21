@@ -1,5 +1,4 @@
-Full scan 22:25 Brisbane: 31 scanned, 28 scored, 0 above 65. On-chain volume Normal (1.09x 7-day avg).
-Signal MIHAO: stopped out, result -1.16R.
+Full scan 23:23 Brisbane: 30 scanned, 27 scored, 0 above 65. On-chain volume Normal (1.08x 7-day avg).
 Market: SOL neutral, ETH risk-on.
 Removed for token safety: ANSEM (Single holder ownership), OPENAI (Mint Authority still enabled), NANA (top 10 wallets hold 30.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
