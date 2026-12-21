@@ -1,7 +1,6 @@
-Full scan 18:28 Brisbane: 38 scanned, 30 scored, 2 above 65. On-chain volume Normal (1.05x 7-day avg).
-NEW bid-ready: CATE (Solana) Breakout retest, opp 70, checks 5/6, stop 12% away, upside 36.1%. Entry 0.017743-0.018153, stop 0.015791, TP 0.020105 / 0.022263 / 0.02442.
-No longer bid-ready: MIHAO (Solana).
-No longer bid-ready: NOVAAI (Robinhood).
+Full scan 19:25 Brisbane: 35 scanned, 30 scored, 2 above 65. On-chain volume Normal (1.06x 7-day avg).
+No longer bid-ready: CATE (Solana).
+Signal CATE: stopped after TP1 (TP1 hit), result 0.15R.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: PONS (top 10 wallets hold 53.6% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), SPCX (Mint Authority still enabled), NET (owner can mint more).
+Removed for token safety: PONS (top 10 wallets hold 53.6% (gate 30%)), SPCX (Mint Authority still enabled), ANSEM (Single holder ownership), JELLYJELLY (Top 10 holders high ownership), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
