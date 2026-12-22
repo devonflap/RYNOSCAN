@@ -1,5 +1,4 @@
-Full scan 11:28 Brisbane: 41 scanned, 33 scored, 2 above 65. On-chain volume Strong (1.2x 7-day avg).
-NEW watch: CLAWDE (Robinhood) Breakout retest, opp 69, checks 5/6, stop 10.7% away, upside 132.9%; weak last 6h.
+Full scan 12:26 Brisbane: 39 scanned, 32 scored, 2 above 65. On-chain volume Strong (1.2x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: ONYC (mint authority still enabled), AGENC (top 10 wallets hold 50% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), NET (owner can mint more).
+Removed for token safety: AGENC (top 10 wallets hold 50.2% (gate 30%)), DBR (top 10 wallets hold 82.4% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
