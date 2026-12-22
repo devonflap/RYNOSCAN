@@ -1,5 +1,3 @@
-Full scan 04:26 Brisbane: 35 scanned, 28 scored, 3 above 65. On-chain volume Strong (1.38x 7-day avg).
-Signal NOVAAI: stopped out, result -1.28R.
+Hourly refresh 05:11 Brisbane: 3 tracked coins refreshed, 3 scored, 1 above 65. On-chain volume Strong (1.38x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: GRIFFAIN (top 10 wallets hold 52.6% (gate 30%)), BIRB (Top 10 holders high ownership), NET (owner can mint more), PNUT (top 10 wallets hold 74.3% (gate 30%)), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
