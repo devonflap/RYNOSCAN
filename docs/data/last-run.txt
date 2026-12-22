@@ -1,4 +1,4 @@
-Full scan 21:26 Brisbane: 38 scanned, 36 scored, 4 above 65. On-chain volume Normal (1.14x 7-day avg).
+Hourly refresh 22:11 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Normal (1.14x 7-day avg).
+NEW watch: JOB (Solana) Liquidity sweep reclaim, opp 83, checks 6/6, stop 26.1% away, upside 229.6%.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: JELLYJELLY (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)), BIRB (Top 10 holders high ownership), CASHCAT (top 10 wallets hold 36.7% (gate 30%)), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
