@@ -1,4 +1,4 @@
-Full scan 07:24 Brisbane: 30 scanned, 23 scored, 0 above 65. On-chain volume Normal (1.09x 7-day avg).
+Full scan 08:27 Brisbane: 33 scanned, 25 scored, 2 above 65. On-chain volume Normal (1.12x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: USELESS (top 10 wallets hold 39.9% (gate 30%)), CARDS (Top 10 holders high ownership), SPCX (Mint Authority still enabled).
+Removed for token safety: BIRB (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)), SPCX (Mint Authority still enabled), PNUT (top 10 wallets hold 74.3% (gate 30%)), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
