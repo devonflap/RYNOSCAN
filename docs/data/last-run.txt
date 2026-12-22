@@ -1,4 +1,3 @@
-Hourly refresh 22:11 Brisbane: 5 tracked coins refreshed, 5 scored, 3 above 65. On-chain volume Normal (1.14x 7-day avg).
-NEW watch: JOB (Solana) Liquidity sweep reclaim, opp 83, checks 6/6, stop 26.1% away, upside 229.6%.
+Hourly refresh 23:11 Brisbane: 4 tracked coins refreshed, 4 scored, 3 above 65. On-chain volume Normal (1.14x 7-day avg).
 Market: SOL neutral, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
