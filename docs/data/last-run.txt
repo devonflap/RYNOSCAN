@@ -1,3 +1,4 @@
-Hourly refresh 05:11 Brisbane: 3 tracked coins refreshed, 3 scored, 1 above 65. On-chain volume Strong (1.38x 7-day avg).
+Full scan 06:25 Brisbane: 33 scanned, 26 scored, 2 above 65. On-chain volume Strong (1.16x 7-day avg).
 Market: SOL neutral, ETH risk-on.
+Removed for token safety: NANA (top 10 wallets hold 30.5% (gate 30%)), SPCX (Mint Authority still enabled), PNUT (top 10 wallets hold 74.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
