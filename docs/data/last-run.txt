@@ -1,4 +1,5 @@
-Full scan 12:26 Brisbane: 39 scanned, 32 scored, 2 above 65. On-chain volume Strong (1.2x 7-day avg).
+Full scan 13:26 Brisbane: 37 scanned, 32 scored, 3 above 65. On-chain volume Strong (1.18x 7-day avg).
+NEW watch: JOB (Solana) Bottom reversal, opp 73, checks 6/6, stop 24.8% away, upside 224.4%.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: AGENC (top 10 wallets hold 50.2% (gate 30%)), DBR (top 10 wallets hold 82.4% (gate 30%)), JELLYJELLY (Top 10 holders high ownership), ANSEM (Single holder ownership).
+Removed for token safety: BIRB (Top 10 holders high ownership), JELLYJELLY (Top 10 holders high ownership), ANSEM (Single holder ownership), CARDS (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
