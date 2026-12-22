@@ -1,5 +1,7 @@
-Full scan 01:27 Brisbane: 33 scanned, 28 scored, 2 above 65. On-chain volume Strong (1.53x 7-day avg).
-NEW bid-ready: NEET (Solana) Volume breakout, opp 88, checks 6/6, stop null% away, upside null%. Entry null-null, stop null, TP null / null / null.
+Full scan 02:26 Brisbane: 35 scanned, 28 scored, 3 above 65. On-chain volume Strong (1.54x 7-day avg).
+No longer bid-ready: NEET (Solana).
+NEW watch: JOB (Solana) Bottom reversal, opp 69, checks 5/6, stop 21% away, upside 250.9%; more sellers than buyers in the last hour.
+Signal NEET: open, open -0.27R.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: GRIFFAIN (top 10 wallets hold 52.6% (gate 30%)), AGENC (top 10 wallets hold 50.3% (gate 30%)), NET (owner can mint more), NANA (top 10 wallets hold 30.5% (gate 30%)).
+Removed for token safety: GRIFFAIN (top 10 wallets hold 52.6% (gate 30%)), NET (owner can mint more), NANA (top 10 wallets hold 30.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
