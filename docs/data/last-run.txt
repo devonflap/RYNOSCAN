@@ -1,5 +1,4 @@
-Full scan 01:26 Brisbane: 33 scanned, 27 scored, 0 above 65. On-chain volume Strong (1.19x 7-day avg).
-Signal SI: open, open -0.1R.
-Market: SOL neutral, ETH risk-on.
-Removed for token safety: GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), ANSEM (Single holder ownership), AGENC (top 10 wallets hold 50.4% (gate 30%)), PNUT (top 10 wallets hold 74.3% (gate 30%)).
+Full scan 02:26 Brisbane: 34 scanned, 25 scored, 0 above 65. On-chain volume Strong (1.23x 7-day avg).
+Market: SOL risk-on, ETH risk-on.
+Removed for token safety: PNUT (top 10 wallets hold 74.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
