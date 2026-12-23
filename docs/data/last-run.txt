@@ -1,3 +1,4 @@
-Hourly refresh 21:12 Brisbane: 6 tracked coins refreshed, 6 scored, 1 above 65. On-chain volume Strong (1.24x 7-day avg).
+Full scan 22:25 Brisbane: 31 scanned, 25 scored, 3 above 65. On-chain volume Strong (1.27x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), ANT (Mint Authority still enabled), ANSEM (Single holder ownership), AGENC (top 10 wallets hold 50.4% (gate 30%)), NET (owner can mint more), MEOWI (top 10 wallets hold 41% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
