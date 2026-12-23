@@ -1,4 +1,4 @@
-Full scan 08:27 Brisbane: 38 scanned, 30 scored, 0 above 65. On-chain volume Normal (1.1x 7-day avg).
+Full scan 09:26 Brisbane: 37 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.16x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: AGENC (top 10 wallets hold 50.4% (gate 30%)), PNUT (top 10 wallets hold 73.5% (gate 30%)).
+Removed for token safety: AGENC (top 10 wallets hold 50.4% (gate 30%)), GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), HSOL (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
