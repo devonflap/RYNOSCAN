@@ -1,4 +1,4 @@
-Full scan 11:26 Brisbane: 32 scanned, 26 scored, 2 above 65. On-chain volume Normal (0.98x 7-day avg).
+Full scan 12:26 Brisbane: 34 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.18x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: NET (owner can mint more), JELLYJELLY (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)), CARDS (Top 10 holders high ownership).
+Removed for token safety: NET (owner can mint more), CARDS (Top 10 holders high ownership), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
