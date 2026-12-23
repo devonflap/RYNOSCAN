@@ -1,6 +1,6 @@
-Full scan 18:24 Brisbane: 27 scanned, 23 scored, 2 above 65. On-chain volume Strong (1.18x 7-day avg).
-NEW bid-ready: SI (Solana) Bottom reversal, opp 71, checks 5/6, stop 32.6% away, upside 97.8%. Entry 0.010668-0.011412, stop 0.0074424, TP 0.014637 / 0.018234 / 0.021832.
-NEW watch: MOW (Robinhood) Ascending triangle, opp 70, checks 5/6, stop 7.4% away, upside 22.1%; no socials/website listed.
+Full scan 19:24 Brisbane: 29 scanned, 25 scored, 2 above 65. On-chain volume Strong (1.19x 7-day avg).
+No longer bid-ready: SI (Solana).
+NEW watch: JOB (Solana) Bottom reversal, opp 74, checks 6/6, stop 18.2% away, upside 269.7%.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: ANT (Mint Authority still enabled), GRIFFAIN (top 10 wallets hold 52.6% (gate 30%)), NET (owner can mint more), ANSEM (Single holder ownership).
+Removed for token safety: ANT (Mint Authority still enabled), GRIFFAIN (top 10 wallets hold 52.6% (gate 30%)), ANSEM (Single holder ownership), NET (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
