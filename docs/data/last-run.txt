@@ -1,4 +1,4 @@
-Full scan 04:28 Brisbane: 42 scanned, 32 scored, 0 above 65. On-chain volume Strong (1.29x 7-day avg).
+Full scan 05:27 Brisbane: 39 scanned, 31 scored, 0 above 65. On-chain volume Strong (1.27x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: PNUT (top 10 wallets hold 73.3% (gate 30%)), WXRP (Mint Authority still enabled), SPCX (Mint Authority still enabled).
+Removed for token safety: USELESS (top 10 wallets hold 39.9% (gate 30%)), PNUT (top 10 wallets hold 73.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
