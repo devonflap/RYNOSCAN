@@ -1,4 +1,4 @@
-Full scan 09:27 Brisbane: 32 scanned, 24 scored, 3 above 65. On-chain volume Strong (1.15x 7-day avg).
+Hourly refresh 10:11 Brisbane: 4 tracked coins refreshed, 4 scored, 1 above 65. On-chain volume Strong (1.15x 7-day avg).
+NEW watch: CLAUDIA (Solana) Bottom reversal, opp 74, checks 6/6, stop 7.6% away, upside 95.9%.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: BIRB (Top 10 holders high ownership), SPCX (Mint Authority still enabled), PNUT (top 10 wallets hold 74.3% (gate 30%)), USELESS (top 10 wallets hold 39.9% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
