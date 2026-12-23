@@ -1,3 +1,5 @@
-Hourly refresh 23:11 Brisbane: 5 tracked coins refreshed, 5 scored, 1 above 65. On-chain volume Strong (1.27x 7-day avg).
+Full scan 00:24 Brisbane: 28 scanned, 23 scored, 1 above 65. On-chain volume Strong (1.2x 7-day avg).
+Signal NEET: stopped out, result -1.14R.
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), ANT (Mint Authority still enabled), ANSEM (Single holder ownership), AGENC (top 10 wallets hold 50.4% (gate 30%)), NET (owner can mint more), PNUT (top 10 wallets hold 74.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
