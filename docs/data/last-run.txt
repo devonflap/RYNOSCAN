@@ -1,4 +1,4 @@
-Hourly refresh 00:11 Brisbane: 7 tracked coins refreshed, 7 scored, 4 above 65. On-chain volume Strong (1.61x 7-day avg).
-NEW bid-ready: STONK (Solana) Inverse H&S, opp 85, checks 6/6, stop 22.8% away, upside 68.5%. Entry 0.06364-0.065101, stop 0.049676, TP 0.079066 / 0.09376 / 0.10846.
+Hourly refresh 01:12 Brisbane: 7 tracked coins refreshed, 7 scored, 2 above 65. On-chain volume Strong (1.61x 7-day avg).
+No longer bid-ready: STONK (Solana).
 Market: SOL risk-on, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
