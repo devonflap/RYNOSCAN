@@ -1,4 +1,7 @@
-Hourly refresh 01:12 Brisbane: 7 tracked coins refreshed, 7 scored, 2 above 65. On-chain volume Strong (1.61x 7-day avg).
-No longer bid-ready: STONK (Solana).
+Full scan 02:28 Brisbane: 32 scanned, 27 scored, 3 above 65. On-chain volume Strong (1.99x 7-day avg).
+NEW bid-ready: MIHAO (Solana) Trend pullback, opp 95, checks 6/6, stop 16.7% away, upside 48%. Entry 0.0034941-0.0037098, stop 0.0030022, TP 0.0042018 / 0.0045244 / 0.005332.
+NEW watch: LAURA (Solana) Trend pullback, opp 67, checks 4/6, stop 52.6% away, upside 140.7%; volume figures disagree; more sellers than buyers in the last hour.
+Signal STONK: open, open 0.01R.
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: AGENC (top 10 wallets hold 50.4% (gate 30%)), GRIFFAIN (top 10 wallets hold 51.8% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
