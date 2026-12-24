@@ -1,4 +1,5 @@
-Full scan 19:27 Brisbane: 39 scanned, 33 scored, 1 above 65. On-chain volume Strong (1.28x 7-day avg).
+Full scan 20:26 Brisbane: 35 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.36x 7-day avg).
+Signal ORBIO: open (TP2 hit), open 1.77R.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: OPENAI (Mint Authority still enabled), PONS (top 10 wallets hold 54.5% (gate 30%)), BIRB (Top 10 holders high ownership), PNUT (top 10 wallets hold 42.7% (gate 30%)), CASHCAT (top 10 wallets hold 37.3% (gate 30%)), GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)).
+Removed for token safety: OPENAI (Mint Authority still enabled), BIRB (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
