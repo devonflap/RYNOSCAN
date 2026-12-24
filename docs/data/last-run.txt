@@ -1,5 +1,4 @@
-Full scan 16:27 Brisbane: 36 scanned, 29 scored, 2 above 65. On-chain volume Strong (1.16x 7-day avg).
-Signal ORBIO: open (TP1 hit), open 1.27R.
+Full scan 17:27 Brisbane: 35 scanned, 28 scored, 1 above 65. On-chain volume Strong (1.17x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), AGENC (top 10 wallets hold 50.4% (gate 30%)), BIRB (Top 10 holders high ownership).
+Removed for token safety: AGENC (top 10 wallets hold 50.4% (gate 30%)), GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), BIRB (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
