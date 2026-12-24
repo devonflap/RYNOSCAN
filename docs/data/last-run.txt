@@ -1,6 +1,5 @@
-Full scan 11:27 Brisbane: 34 scanned, 27 scored, 1 above 65. On-chain volume Normal (1.05x 7-day avg).
-No longer bid-ready: ZCAT (Solana).
-Signal ZCAT: open, open -0.17R.
+Full scan 12:27 Brisbane: 37 scanned, 31 scored, 1 above 65. On-chain volume Normal (1.02x 7-day avg).
+NEW bid-ready: ZCAT (Solana) Breakout retest, opp 72, checks 3/6, stop null% away, upside null%. Entry null-null, stop null, TP null / null / null.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), AGENC (top 10 wallets hold 50.4% (gate 30%)).
+Removed for token safety: OPENAI (Mint Authority still enabled), GRIFFAIN (top 10 wallets hold 52.2% (gate 30%)), GUAC (top 10 wallets hold 43.9% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
