@@ -1,4 +1,5 @@
-Full scan 05:27 Brisbane: 37 scanned, 30 scored, 3 above 65. On-chain volume Strong (1.47x 7-day avg).
-NEW bid-ready: MIHAO (Solana) Trend pullback, opp 95, checks 6/6, stop 16.7% away, upside 48%. Entry 0.0034941-0.0037098, stop 0.0030022, TP 0.0042018 / 0.0045244 / 0.005332.
+Full scan 06:26 Brisbane: 31 scanned, 24 scored, 2 above 65. On-chain volume Strong (1.61x 7-day avg).
+NEW bid-ready: MIHAO (Solana) Trend pullback, opp 92, checks 6/6, stop 18.7% away, upside 44.5%. Entry 0.0035825-0.0037987, stop 0.0030017, TP 0.0043796 / 0.0045244 / 0.005332.
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: OPENAI (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
