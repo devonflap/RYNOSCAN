@@ -1,4 +1,4 @@
-Hourly refresh 04:11 Brisbane: 6 tracked coins refreshed, 6 scored, 2 above 65. On-chain volume Strong (1.99x 7-day avg).
-No longer bid-ready: MIHAO (Solana).
+Full scan 05:27 Brisbane: 37 scanned, 30 scored, 3 above 65. On-chain volume Strong (1.47x 7-day avg).
+NEW bid-ready: MIHAO (Solana) Trend pullback, opp 95, checks 6/6, stop 16.7% away, upside 48%. Entry 0.0034941-0.0037098, stop 0.0030022, TP 0.0042018 / 0.0045244 / 0.005332.
 Market: SOL risk-on, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
