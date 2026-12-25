@@ -1,5 +1,5 @@
-Full scan 11:29 Brisbane: 35 scanned, 29 scored, 4 above 65. On-chain volume Strong (1.55x 7-day avg).
-NEW bid-ready: STONK (Solana) Inverse H&S, opp 86, checks 6/6, stop 24.3% away, upside 72.9%. Entry 0.064738-0.066287, stop 0.049587, TP 0.081438 / 0.097363 / 0.11329.
+Hourly refresh 12:11 Brisbane: 6 tracked coins refreshed, 6 scored, 3 above 65. On-chain volume Strong (1.55x 7-day avg).
+No longer bid-ready: STONK (Solana).
+No longer bid-ready: MIHAO (Solana).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: OPENAI (Mint Authority still enabled), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
