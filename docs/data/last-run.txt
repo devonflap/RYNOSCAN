@@ -1,5 +1,4 @@
-Hourly refresh 16:12 Brisbane: 6 tracked coins refreshed, 6 scored, 2 above 65. On-chain volume Normal (1.11x 7-day avg).
-NEW watch: CLAUDIA (Solana) Bottom reversal, opp 68, checks 5/6, stop 13.1% away, upside 124.1%; volume fading.
-Signal ZCAT: open (TP1 hit), open 1.79R.
+Full scan 17:26 Brisbane: 33 scanned, 27 scored, 3 above 65. On-chain volume Strong (1.42x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: VIRTUAL (owner can mint more), AGENC (top 10 wallets hold 50.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
