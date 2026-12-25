@@ -1,4 +1,5 @@
-Full scan 21:26 Brisbane: 31 scanned, 25 scored, 0 above 65. On-chain volume Strong (1.18x 7-day avg).
+Full scan 22:25 Brisbane: 32 scanned, 25 scored, 2 above 65. On-chain volume Strong (1.18x 7-day avg).
+NEW watch: CLAUDIA (Solana) Bottom reversal, opp 72, checks 6/6, stop 11.1% away, upside 128.1%.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: VIRTUAL (owner can mint more).
+Removed for token safety: SKYNET (top 10 wallets hold 31.2% (gate 30%)), VIRTUAL (owner can mint more), JELLYJELLY (Top 10 holders high ownership), PNUT (top 10 wallets hold 51.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
