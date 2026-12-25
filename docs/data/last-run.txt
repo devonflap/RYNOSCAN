@@ -1,4 +1,4 @@
-Full scan 09:26 Brisbane: 30 scanned, 24 scored, 1 above 65. On-chain volume Strong (1.32x 7-day avg).
+Full scan 10:27 Brisbane: 31 scanned, 25 scored, 1 above 65. On-chain volume Strong (1.56x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: OPENAI (Mint Authority still enabled), JELLYJELLY (Top 10 holders high ownership), PNUT (top 10 wallets hold 42.7% (gate 30%)).
+Removed for token safety: OPENAI (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
