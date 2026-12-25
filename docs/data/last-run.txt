@@ -1,4 +1,4 @@
-Hourly refresh 18:12 Brisbane: 6 tracked coins refreshed, 6 scored, 2 above 65. On-chain volume Strong (1.42x 7-day avg).
-No longer bid-ready: THREE (Solana).
+Full scan 19:26 Brisbane: 35 scanned, 29 scored, 0 above 65. On-chain volume Strong (1.17x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: JELLYJELLY (Top 10 holders high ownership), VIRTUAL (owner can mint more).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
