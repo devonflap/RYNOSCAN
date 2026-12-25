@@ -1,4 +1,5 @@
-Hourly refresh 15:12 Brisbane: 8 tracked coins refreshed, 8 scored, 3 above 65. On-chain volume Normal (1.11x 7-day avg).
-Signal THREE: open, open -0.11R.
+Hourly refresh 16:12 Brisbane: 6 tracked coins refreshed, 6 scored, 2 above 65. On-chain volume Normal (1.11x 7-day avg).
+NEW watch: CLAUDIA (Solana) Bottom reversal, opp 68, checks 5/6, stop 13.1% away, upside 124.1%; volume fading.
+Signal ZCAT: open (TP1 hit), open 1.79R.
 Market: SOL risk-on, ETH risk-on.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
