@@ -1,4 +1,4 @@
-Full scan 06:26 Brisbane: 33 scanned, 25 scored, 0 above 65. On-chain volume Normal (1.05x 7-day avg).
+Full scan 07:26 Brisbane: 34 scanned, 26 scored, 0 above 65. On-chain volume Normal (0.99x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: BIRB (Top 10 holders high ownership), PNUT (top 10 wallets hold 51.2% (gate 30%)).
+Removed for token safety: BIRB (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)), BONK (top 10 wallets hold 40.5% (gate 30%)), SPCX (Mint Authority still enabled), PNUT (top 10 wallets hold 51.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
