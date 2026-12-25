@@ -1,5 +1,5 @@
-Full scan 03:26 Brisbane: 33 scanned, 26 scored, 1 above 65. On-chain volume Strong (1.19x 7-day avg).
-No longer bid-ready: TROLL (Solana).
+Full scan 04:24 Brisbane: 30 scanned, 24 scored, 1 above 65. On-chain volume Normal (1.09x 7-day avg).
+NEW bid-ready: TROLL (Solana) Volume breakout, opp 66, checks 4/6, stop null% away, upside null%. Entry null-null, stop null, TP null / null / null.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: JELLYJELLY (Top 10 holders high ownership), BIRB (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)).
+Removed for token safety: BIRB (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.3% (gate 30%)), PNUT (top 10 wallets hold 51.2% (gate 30%)), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
