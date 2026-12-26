@@ -1,5 +1,5 @@
-Full scan 21:27 Brisbane: 32 scanned, 24 scored, 1 above 65. On-chain volume Below normal (0.81x 7-day avg).
+Full scan 22:26 Brisbane: 35 scanned, 27 scored, 2 above 65. On-chain volume Below normal (0.84x 7-day avg).
 On-chain volume is weak today, so keep trades at none or minimum.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: VIRTUAL (owner can mint more), BONK (top 10 wallets hold 40.4% (gate 30%)), $1 (top 10 wallets hold 37.7% (gate 30%)).
+Removed for token safety: ME (Top 10 holders high ownership), USELESS (top 10 wallets hold 40.1% (gate 30%)), BIRB (Top 10 holders high ownership), PNUT (top 10 wallets hold 51.8% (gate 30%)), BONK (top 10 wallets hold 40.4% (gate 30%)), 2Z (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
