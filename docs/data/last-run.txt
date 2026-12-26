@@ -1,4 +1,4 @@
-Hourly refresh 14:12 Brisbane: 6 tracked coins refreshed, 6 scored, 1 above 65. On-chain volume Normal (0.96x 7-day avg).
-NEW watch: STONK (Solana) Breakout retest, opp 66, checks 6/6, stop 10.5% away, upside 31.5%.
+Full scan 15:27 Brisbane: 34 scanned, 26 scored, 0 above 65. On-chain volume Normal (1.02x 7-day avg).
 Market: SOL neutral, ETH neutral.
+Removed for token safety: VIRTUAL (owner can mint more), BONK (top 10 wallets hold 40.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
