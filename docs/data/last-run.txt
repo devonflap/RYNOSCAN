@@ -1,4 +1,4 @@
-Full scan 13:26 Brisbane: 32 scanned, 25 scored, 3 above 65. On-chain volume Normal (0.96x 7-day avg).
-Market: SOL risk-on, ETH risk-on.
-Removed for token safety: VIRTUAL (owner can mint more), PNUT (top 10 wallets hold 51.2% (gate 30%)), BONK (top 10 wallets hold 40.5% (gate 30%)).
+Hourly refresh 14:12 Brisbane: 6 tracked coins refreshed, 6 scored, 1 above 65. On-chain volume Normal (0.96x 7-day avg).
+NEW watch: STONK (Solana) Breakout retest, opp 66, checks 6/6, stop 10.5% away, upside 31.5%.
+Market: SOL neutral, ETH neutral.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
