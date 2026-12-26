@@ -1,6 +1,4 @@
-Full scan 03:28 Brisbane: 38 scanned, 28 scored, 2 above 65. On-chain volume Below normal (0.76x 7-day avg).
-On-chain volume is weak today, so keep trades at none or minimum.
-NEW watch: NEET (Solana) Cup & handle, opp 68, checks 5/6, stop null% away, upside null%; volume fading.
-Market: SOL neutral, ETH risk-on.
-Removed for token safety: ME (Top 10 holders high ownership), USELESS (top 10 wallets hold 40.1% (gate 30%)), SKYNET (top 10 wallets hold 31.3% (gate 30%)), VIRTUAL (owner can mint more), BONK (top 10 wallets hold 40.4% (gate 30%)).
+Full scan 04:28 Brisbane: 38 scanned, 27 scored, 0 above 65. On-chain volume Normal (0.88x 7-day avg).
+Market: SOL risk-on, ETH risk-on.
+Removed for token safety: ME (Top 10 holders high ownership), USELESS (top 10 wallets hold 40.1% (gate 30%)), VIRTUAL (owner can mint more), BONK (top 10 wallets hold 40.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
