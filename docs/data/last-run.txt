@@ -1,4 +1,4 @@
-Full scan 23:26 Brisbane: 34 scanned, 26 scored, 2 above 65. On-chain volume Normal (0.95x 7-day avg).
-Market: SOL risk-on, ETH risk-on.
-Removed for token safety: ME (Top 10 holders high ownership), USELESS (top 10 wallets hold 40.1% (gate 30%)), BIRB (Top 10 holders high ownership), BONK (top 10 wallets hold 40.4% (gate 30%)), 2Z (Mint Authority still enabled).
+Full scan 00:25 Brisbane: 31 scanned, 24 scored, 2 above 65. On-chain volume Normal (0.92x 7-day avg).
+Market: SOL neutral, ETH risk-on.
+Removed for token safety: ME (Top 10 holders high ownership), TRUMP (Top 10 holders high ownership), USELESS (top 10 wallets hold 40.1% (gate 30%)), BIRB (Top 10 holders high ownership), PNUT (top 10 wallets hold 51.8% (gate 30%)), BONK (top 10 wallets hold 40.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
