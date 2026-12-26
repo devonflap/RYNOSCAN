@@ -1,5 +1,5 @@
-Full scan 05:28 Brisbane: 37 scanned, 27 scored, 2 above 65. On-chain volume Normal (0.89x 7-day avg).
-NEW watch: NEET (Solana) Cup & handle, opp 68, checks 5/6, stop null% away, upside null%; volume fading.
-Market: SOL risk-on, ETH risk-on.
-Removed for token safety: ME (Top 10 holders high ownership), VIRTUAL (owner can mint more).
+Full scan 06:26 Brisbane: 35 scanned, 26 scored, 3 above 65. On-chain volume Normal (0.89x 7-day avg).
+NEW bid-ready: MIHAO (Solana) Trend pullback, opp 92, checks 6/6, stop 11.9% away, upside 50.5%. Entry 0.0034593-0.0036283, stop 0.0031224, TP 0.0040709 / 0.0045525 / 0.005332.
+Market: SOL neutral, ETH risk-on.
+Removed for token safety: BIRB (Top 10 holders high ownership), VIRTUAL (owner can mint more), USELESS (top 10 wallets hold 40.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
