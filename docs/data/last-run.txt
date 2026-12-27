@@ -1,6 +1,5 @@
-Full scan 22:25 Brisbane: 28 scanned, 20 scored, 1 above 65. On-chain volume Below normal (0.65x 7-day avg).
+Full scan 23:26 Brisbane: 29 scanned, 23 scored, 1 above 65. On-chain volume Below normal (0.64x 7-day avg).
 On-chain volume is weak today, so keep trades at none or minimum.
-NEW watch: MOW (Robinhood) Inverse H&S, opp 74, checks 5/6, stop 70.1% away, upside 210.3%; no socials/website listed.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: BIRB (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.1% (gate 30%)).
+Removed for token safety: BIRB (Top 10 holders high ownership), AGENC (top 10 wallets hold 50.1% (gate 30%)), USELESS (top 10 wallets hold 40.3% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
