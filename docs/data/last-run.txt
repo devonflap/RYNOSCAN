@@ -1,3 +1,5 @@
-Hourly refresh 07:12 Brisbane: 4 tracked coins refreshed, 4 scored, 1 above 65. On-chain volume Strong (1.19x 7-day avg).
+Full scan 08:26 Brisbane: 34 scanned, 29 scored, 2 above 65. On-chain volume Strong (1.19x 7-day avg).
+Signal TROLL: hit TP3 (TP3 hit), result 1.72R.
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: CARDS (Top 10 holders high ownership), USELESS (top 10 wallets hold 40.3% (gate 30%)), SKYNET (top 10 wallets hold 31.4% (gate 30%)), AGENC (top 10 wallets hold 50.1% (gate 30%)), SPCX (Mint Authority still enabled), RUSH (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
