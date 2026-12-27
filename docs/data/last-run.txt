@@ -1,5 +1,4 @@
-Full scan 05:26 Brisbane: 32 scanned, 27 scored, 1 above 65. On-chain volume Normal (1.07x 7-day avg).
-Signal TROLL: open (TP1 hit), open 0.98R.
+Full scan 06:25 Brisbane: 32 scanned, 26 scored, 3 above 65. On-chain volume Strong (1.19x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: BONK (top 10 wallets hold 40.4% (gate 30%)), PIPPIN (Single holder ownership), SPCX (Mint Authority still enabled).
+Removed for token safety: CARDS (Top 10 holders high ownership), BONK (top 10 wallets hold 40.4% (gate 30%)), RUSH (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
