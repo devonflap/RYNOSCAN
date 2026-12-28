@@ -1,4 +1,4 @@
-Full scan 12:26 Brisbane: 32 scanned, 30 scored, 0 above 65. On-chain volume Strong (1.46x 7-day avg).
+Full scan 13:25 Brisbane: 32 scanned, 30 scored, 0 above 65. On-chain volume Strong (1.22x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: PIPPIN (Single holder ownership), JELLYJELLY (Top 10 holders high ownership), ANSEM (Single holder ownership).
+Removed for token safety: PIPPIN (Single holder ownership), JELLYJELLY (Top 10 holders high ownership), ANSEM (Single holder ownership), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
