@@ -1,4 +1,4 @@
-Full scan 10:31 Brisbane: 30 scanned, 28 scored, 2 above 65. On-chain volume Strong (1.47x 7-day avg).
+Full scan 11:27 Brisbane: 32 scanned, 29 scored, 1 above 65. On-chain volume Strong (1.54x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
 Removed for token safety: PIPPIN (Single holder ownership), PONS (top 10 wallets hold 53.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
