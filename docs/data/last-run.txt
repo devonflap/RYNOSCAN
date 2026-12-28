@@ -1,4 +1,4 @@
-Full scan 18:27 Brisbane: 35 scanned, 27 scored, 1 above 65. On-chain volume Strong (1.55x 7-day avg).
-Market: SOL neutral, ETH risk-on.
-Removed for token safety: RUSH (Mint Authority still enabled), SPCX (Mint Authority still enabled), CARDS (Top 10 holders high ownership).
+Full scan 19:28 Brisbane: 37 scanned, 28 scored, 0 above 65. On-chain volume Strong (1.6x 7-day avg).
+Market: SOL risk-on, ETH risk-on.
+Removed for token safety: RUSH (Mint Authority still enabled), CARDS (Top 10 holders high ownership), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
