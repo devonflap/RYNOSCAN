@@ -1,4 +1,5 @@
-Full scan 21:28 Brisbane: 39 scanned, 29 scored, 0 above 65. On-chain volume Strong (1.78x 7-day avg).
-Market: SOL risk-on, ETH risk-on.
-Removed for token safety: RUSH (Mint Authority still enabled), CARDS (Top 10 holders high ownership).
+Full scan 22:29 Brisbane: 39 scanned, 30 scored, 2 above 65. On-chain volume Strong (1.76x 7-day avg).
+NEW bid-ready: CHUMP (Robinhood) Falling wedge, opp 86, checks 6/6, stop 19.8% away, upside 41.6%. Entry 0.0013206-0.0013931, stop 0.0010887, TP 0.001625 / 0.0016312 / 0.0019218.
+Market: SOL neutral, ETH risk-on.
+Removed for token safety: PIPPIN (Single holder ownership), $1 (top 10 wallets hold 33.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
