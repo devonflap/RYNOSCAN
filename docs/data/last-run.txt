@@ -1,4 +1,4 @@
-Full scan 08:25 Brisbane: 32 scanned, 26 scored, 2 above 65. On-chain volume Strong (1.5x 7-day avg).
+Full scan 09:27 Brisbane: 34 scanned, 28 scored, 1 above 65. On-chain volume Strong (1.34x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
 Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
