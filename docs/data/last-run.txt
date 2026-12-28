@@ -1,4 +1,4 @@
-Full scan 16:27 Brisbane: 32 scanned, 26 scored, 0 above 65. On-chain volume Strong (1.48x 7-day avg).
-Market: SOL risk-on, ETH risk-on.
+Full scan 17:27 Brisbane: 33 scanned, 25 scored, 0 above 65. On-chain volume Strong (1.52x 7-day avg).
+Market: SOL neutral, ETH risk-on.
 Removed for token safety: SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
