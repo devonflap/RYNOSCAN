@@ -1,5 +1,4 @@
-Full scan 23:28 Brisbane: 34 scanned, 27 scored, 3 above 65. On-chain volume Strong (1.86x 7-day avg).
-NEW bid-ready: CHUMP (Robinhood) Falling wedge, opp 78, checks 5/6, stop 19.8% away, upside 41.6%. Entry 0.0013206-0.0013931, stop 0.0010887, TP 0.001625 / 0.0016312 / 0.0019218.
+Hourly refresh 00:12 Brisbane: 5 tracked coins refreshed, 5 scored, 2 above 65. On-chain volume Strong (1.86x 7-day avg).
+No longer bid-ready: CHUMP (Robinhood).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: PIPPIN (Single holder ownership), $1 (top 10 wallets hold 34.1% (gate 30%)), USELESS (top 10 wallets hold 40.2% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
