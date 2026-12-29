@@ -1,4 +1,5 @@
-Full scan 05:27 Brisbane: 34 scanned, 27 scored, 2 above 65. On-chain volume Normal (1.07x 7-day avg).
+Full scan 06:27 Brisbane: 35 scanned, 27 scored, 1 above 65. On-chain volume Normal (1.08x 7-day avg).
+Signal MIHAO: stopped out, result -1.08R.
 Market: SOL neutral, ETH neutral.
-Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)), BAN (Top 10 holders high ownership).
+Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)), USFF (High holder correlation).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
