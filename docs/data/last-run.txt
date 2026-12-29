@@ -1,4 +1,5 @@
-Full scan 17:27 Brisbane: 34 scanned, 25 scored, 2 above 65. On-chain volume Strong (1.35x 7-day avg).
-Market: SOL neutral, ETH risk-on.
-Removed for token safety: PIPPIN (Single holder ownership), $1 (top 10 wallets hold 34.1% (gate 30%)).
+Full scan 18:27 Brisbane: 38 scanned, 27 scored, 1 above 65. On-chain volume Normal (0.97x 7-day avg).
+NEW bid-ready: TROLL (Solana) Cup & handle, opp 79, checks 5/6, stop null% away, upside null%. Entry null-null, stop null, TP null / null / null.
+Market: SOL neutral, ETH neutral.
+Removed for token safety: PIPPIN (Single holder ownership), $1 (top 10 wallets hold 34.1% (gate 30%)), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
