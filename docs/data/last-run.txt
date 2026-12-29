@@ -1,5 +1,4 @@
-Full scan 22:26 Brisbane: 31 scanned, 22 scored, 1 above 65. On-chain volume Normal (0.91x 7-day avg).
-NEW watch: CATE (Solana) Bottom reversal, opp 71, checks 6/6, stop 13.2% away, upside 39.5%.
+Full scan 23:25 Brisbane: 28 scanned, 23 scored, 2 above 65. On-chain volume Normal (0.9x 7-day avg).
 Market: SOL neutral, ETH neutral.
-Removed for token safety: TRUMP (Top 10 holders high ownership), $1 (top 10 wallets hold 34.1% (gate 30%)).
+Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)), SPCX (Mint Authority still enabled).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
