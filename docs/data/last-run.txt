@@ -1,4 +1,5 @@
-Full scan 20:26 Brisbane: 34 scanned, 24 scored, 1 above 65. On-chain volume Strong (1.32x 7-day avg).
+Full scan 21:25 Brisbane: 32 scanned, 23 scored, 1 above 65. On-chain volume Strong (1.33x 7-day avg).
+No longer bid-ready: TROLL (Solana).
 Market: SOL neutral, ETH neutral.
 Removed for token safety: PIPPIN (Single holder ownership), $1 (top 10 wallets hold 34.1% (gate 30%)), TRUMP (Top 10 holders high ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
