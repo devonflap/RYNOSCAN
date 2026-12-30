@@ -1,4 +1,5 @@
-Hourly refresh 21:13 Brisbane: 5 tracked coins refreshed, 5 scored, 2 above 65. On-chain volume Strong (1.3x 7-day avg).
-NEW bid-ready: CLAWDE (Robinhood) Liquidity sweep reclaim, opp 86, checks 5/6, stop 22.2% away, upside 191.9%. Entry 0.000857-0.00092557, stop 0.00069327, TP 0.0014646 / 0.0018988 / 0.0026016.
+Full scan 22:28 Brisbane: 31 scanned, 27 scored, 1 above 65. On-chain volume Strong (1.4x 7-day avg).
+No longer bid-ready: CLAWDE (Robinhood).
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: AGENC (top 10 wallets hold 49.4% (gate 30%)), PONS (top 10 wallets hold 53.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
