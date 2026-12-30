@@ -1,3 +1,4 @@
-Hourly refresh 11:12 Brisbane: 5 tracked coins refreshed, 5 scored, 2 above 65. On-chain volume Normal (1.05x 7-day avg).
+Full scan 12:28 Brisbane: 34 scanned, 25 scored, 3 above 65. On-chain volume Normal (0.9x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
+Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)), ANSEM (Single holder ownership), SKYNET (top 10 wallets hold 32.8% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
