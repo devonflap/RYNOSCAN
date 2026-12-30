@@ -1,6 +1,6 @@
-Full scan 01:27 Brisbane: 28 scanned, 22 scored, 1 above 65. On-chain volume Strong (1.7x 7-day avg).
-Signal CLAWDE: open, open -0.09R.
-Signal SI: time exit (7 days), result -0.36R.
+Full scan 02:30 Brisbane: 33 scanned, 26 scored, 3 above 65. On-chain volume Strong (1.63x 7-day avg).
+NEW bid-ready: TROLL (Solana) Breakout retest, opp 74, checks 5/6, stop null% away, upside null%. Entry null-null, stop null, TP null / null / null.
+Signal TROLL: open, open -0.08R.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)), AGENC (top 10 wallets hold 48.8% (gate 30%)).
+Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)), BONK (top 10 wallets hold 40.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
