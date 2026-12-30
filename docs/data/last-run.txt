@@ -1,5 +1,5 @@
-Full scan 17:28 Brisbane: 33 scanned, 28 scored, 1 above 65. On-chain volume Strong (1.19x 7-day avg).
-Signal ZCAT: hit TP3 (TP3 hit), result 4.41R.
+Full scan 18:28 Brisbane: 34 scanned, 27 scored, 3 above 65. On-chain volume Strong (1.25x 7-day avg).
+NEW watch: STONK (Solana) Volume breakout, opp 73, checks 6/6, stop null% away, upside null%.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: ANSEM (Single holder ownership), USELESS (top 10 wallets hold 39% (gate 30%)), $1 (top 10 wallets hold 34.1% (gate 30%)), PONS (top 10 wallets hold 53.5% (gate 30%)).
+Removed for token safety: AGENC (top 10 wallets hold 49.4% (gate 30%)), $1 (top 10 wallets hold 34.1% (gate 30%)), PONS (top 10 wallets hold 53.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
