@@ -1,5 +1,4 @@
-Full scan 06:28 Brisbane: 32 scanned, 25 scored, 1 above 65. On-chain volume Strong (2.01x 7-day avg).
-No longer bid-ready: TROLL (Solana).
+Full scan 07:28 Brisbane: 30 scanned, 24 scored, 0 above 65. On-chain volume Strong (2.1x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
 Removed for token safety: ANSEM (Single holder ownership), POPCAT (top 10 wallets hold 42.7% (gate 30%)), $1 (top 10 wallets hold 34.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
