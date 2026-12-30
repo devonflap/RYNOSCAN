@@ -1,5 +1,5 @@
-Full scan 22:28 Brisbane: 31 scanned, 27 scored, 1 above 65. On-chain volume Strong (1.4x 7-day avg).
-No longer bid-ready: CLAWDE (Robinhood).
+Full scan 23:29 Brisbane: 34 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.91x 7-day avg).
+NEW watch: STONK (Solana) Bottom reversal, opp 71, checks 5/6, stop 16.9% away, upside 50.7%; volume fading.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: AGENC (top 10 wallets hold 49.4% (gate 30%)), PONS (top 10 wallets hold 53.5% (gate 30%)).
+Removed for token safety: MET (top 10 wallets hold 79.9% (gate 30%)), AGENC (top 10 wallets hold 49.4% (gate 30%)), $WIF (top 10 wallets hold 43.5% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
