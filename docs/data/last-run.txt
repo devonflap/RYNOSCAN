@@ -1,5 +1,5 @@
-Full scan 23:29 Brisbane: 34 scanned, 27 scored, 2 above 65. On-chain volume Strong (1.91x 7-day avg).
-NEW watch: STONK (Solana) Bottom reversal, opp 71, checks 5/6, stop 16.9% away, upside 50.7%; volume fading.
+Full scan 00:27 Brisbane: 30 scanned, 24 scored, 4 above 65. On-chain volume Strong (1.24x 7-day avg).
+Signal CLAWDE: open, open -0.14R.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: MET (top 10 wallets hold 79.9% (gate 30%)), AGENC (top 10 wallets hold 49.4% (gate 30%)), $WIF (top 10 wallets hold 43.5% (gate 30%)).
+Removed for token safety: BONK (top 10 wallets hold 40.5% (gate 30%)), $1 (top 10 wallets hold 34.1% (gate 30%)), AGENC (top 10 wallets hold 49.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
