@@ -1,4 +1,3 @@
-Full scan 10:26 Brisbane: 32 scanned, 24 scored, 3 above 65. On-chain volume Normal (1.05x 7-day avg).
+Hourly refresh 11:12 Brisbane: 5 tracked coins refreshed, 5 scored, 2 above 65. On-chain volume Normal (1.05x 7-day avg).
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: SPCX (Mint Authority still enabled), $1 (top 10 wallets hold 34.1% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
