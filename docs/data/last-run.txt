@@ -1,5 +1,6 @@
-Full scan 00:27 Brisbane: 30 scanned, 24 scored, 4 above 65. On-chain volume Strong (1.24x 7-day avg).
-Signal CLAWDE: open, open -0.14R.
+Full scan 01:27 Brisbane: 28 scanned, 22 scored, 1 above 65. On-chain volume Strong (1.7x 7-day avg).
+Signal CLAWDE: open, open -0.09R.
+Signal SI: time exit (7 days), result -0.36R.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: BONK (top 10 wallets hold 40.5% (gate 30%)), $1 (top 10 wallets hold 34.1% (gate 30%)), AGENC (top 10 wallets hold 49.4% (gate 30%)).
+Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)), AGENC (top 10 wallets hold 48.8% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
