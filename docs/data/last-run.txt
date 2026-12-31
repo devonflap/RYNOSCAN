@@ -1,5 +1,4 @@
-Full scan 05:28 Brisbane: 31 scanned, 27 scored, 1 above 65. On-chain volume Strong (2.24x 7-day avg).
-NEW watch: STONK (Solana) Breakout retest, opp 70, checks 5/6, stop 7.7% away, upside 23.1%; more sellers than buyers in the last hour.
+Full scan 06:28 Brisbane: 30 scanned, 26 scored, 0 above 65. On-chain volume Strong (2.25x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: POPCAT (top 10 wallets hold 42.7% (gate 30%)), ANSEM (Single holder ownership), PNUT (top 10 wallets hold 49.4% (gate 30%)).
+Removed for token safety: AGENC (top 10 wallets hold 48.7% (gate 30%)), PNUT (top 10 wallets hold 49.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
