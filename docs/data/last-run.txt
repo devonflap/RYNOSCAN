@@ -1,4 +1,4 @@
-Full scan 01:29 Brisbane: 35 scanned, 32 scored, 0 above 65. On-chain volume Strong (2.18x 7-day avg).
+Full scan 02:28 Brisbane: 33 scanned, 28 scored, 0 above 65. On-chain volume Strong (2.28x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: POPCAT (top 10 wallets hold 42.7% (gate 30%)), ANSEM (Single holder ownership), $1 (top 10 wallets hold 31.1% (gate 30%)), PNUT (top 10 wallets hold 49.4% (gate 30%)).
+Removed for token safety: POPCAT (top 10 wallets hold 42.7% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
