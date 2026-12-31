@@ -1,4 +1,5 @@
-Full scan 09:30 Brisbane: 33 scanned, 26 scored, 2 above 65. On-chain volume Strong (2.01x 7-day avg).
-Market: SOL risk-on, ETH risk-on.
-Removed for token safety: ANSEM (Single holder ownership), POPCAT (top 10 wallets hold 42.7% (gate 30%)), $1 (top 10 wallets hold 34.1% (gate 30%)), JELLYJELLY (Top 10 holders high ownership).
+Full scan 10:29 Brisbane: 30 scanned, 23 scored, 2 above 65. On-chain volume Strong (2.3x 7-day avg).
+NEW watch: THREE (Solana) Double bottom, opp 79, checks 6/6, stop null% away, upside null%; paid DexScreener boost active (promotion, not organic demand).
+Market: SOL neutral, ETH risk-on.
+Removed for token safety: $1 (top 10 wallets hold 34.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
