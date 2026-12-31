@@ -1,4 +1,5 @@
-Full scan 22:30 Brisbane: 35 scanned, 29 scored, 0 above 65. On-chain volume Strong (2.24x 7-day avg).
+Full scan 23:32 Brisbane: 33 scanned, 28 scored, 1 above 65. On-chain volume Strong (2.26x 7-day avg).
+NEW watch: IMAGINE (Solana) Inverse H&S, opp 66, checks 4/6, stop 84.4% away, upside 253.2%; more sellers than buyers in the last hour; volume fading.
 Market: SOL risk-on, ETH risk-on.
-Removed for token safety: POPCAT (top 10 wallets hold 42.7% (gate 30%)), ANSEM (Single holder ownership), $1 (top 10 wallets hold 34.1% (gate 30%)), USELESS (top 10 wallets hold 39% (gate 30%)).
+Removed for token safety: POPCAT (top 10 wallets hold 42.7% (gate 30%)), ANSEM (Single holder ownership), $1 (top 10 wallets hold 34.1% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
