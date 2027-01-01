@@ -1,4 +1,4 @@
-Full scan 09:27 Brisbane: 28 scanned, 25 scored, 0 above 65. On-chain volume Strong (2.53x 7-day avg).
+Full scan 10:27 Brisbane: 30 scanned, 26 scored, 0 above 65. On-chain volume Strong (1.69x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: AGENC (top 10 wallets hold 48.7% (gate 30%)), ANSEM (Single holder ownership), PNUT (top 10 wallets hold 49.4% (gate 30%)).
+Removed for token safety: AGENC (top 10 wallets hold 48.7% (gate 30%)), $1 (top 10 wallets hold 31.1% (gate 30%)), PNUT (top 10 wallets hold 49.4% (gate 30%)), BIRB (Top 10 holders high ownership), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
