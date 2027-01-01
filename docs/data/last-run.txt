@@ -1,4 +1,3 @@
-Full scan 21:28 Brisbane: 30 scanned, 22 scored, 4 above 65. On-chain volume Strong (1.76x 7-day avg).
+Hourly refresh 22:15 Brisbane: 6 tracked coins refreshed, 6 scored, 1 above 65. On-chain volume Strong (1.76x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: $1 (top 10 wallets hold 31.1% (gate 30%)), AGENC (top 10 wallets hold 48.7% (gate 30%)), ANSEM (Single holder ownership), POPCAT (top 10 wallets hold 40.2% (gate 30%)), USELESS (top 10 wallets hold 39% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
