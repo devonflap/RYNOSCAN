@@ -1,5 +1,4 @@
-Full scan 16:28 Brisbane: 30 scanned, 25 scored, 2 above 65. On-chain volume Strong (1.25x 7-day avg).
-Signal THREE: time exit (7 days) (TP2 hit), result 1.41R.
+Full scan 17:28 Brisbane: 29 scanned, 24 scored, 3 above 65. On-chain volume Strong (1.28x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: SPCX (Mint Authority still enabled), $1 (top 10 wallets hold 31.1% (gate 30%)), AGENC (top 10 wallets hold 48.7% (gate 30%)).
+Removed for token safety: $1 (top 10 wallets hold 31.1% (gate 30%)), AGENC (top 10 wallets hold 48.7% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
