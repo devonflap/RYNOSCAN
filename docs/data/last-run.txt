@@ -1,5 +1,4 @@
-Full scan 12:28 Brisbane: 30 scanned, 26 scored, 0 above 65. On-chain volume Strong (1.91x 7-day avg).
-Signal TROLL: open, open -0.16R.
+Full scan 13:28 Brisbane: 30 scanned, 26 scored, 0 above 65. On-chain volume Strong (1.67x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: AGENC (top 10 wallets hold 48.7% (gate 30%)), $1 (top 10 wallets hold 31.1% (gate 30%)), PNUT (top 10 wallets hold 49.4% (gate 30%)), ANSEM (Single holder ownership), SPCX (Mint Authority still enabled), USELESS (top 10 wallets hold 39% (gate 30%)).
+Removed for token safety: AGENC (top 10 wallets hold 48.7% (gate 30%)), $1 (top 10 wallets hold 31.1% (gate 30%)), PNUT (top 10 wallets hold 50.1% (gate 30%)), USELESS (top 10 wallets hold 39% (gate 30%)), ANSEM (Single holder ownership).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
