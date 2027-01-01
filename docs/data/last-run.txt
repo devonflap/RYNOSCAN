@@ -1,5 +1,4 @@
-Full scan 14:29 Brisbane: 30 scanned, 24 scored, 1 above 65. On-chain volume Strong (1.62x 7-day avg).
-NEW watch: THREE (Solana) Breakout retest, opp 74, checks 5/6, stop null% away, upside null%; volume fading; paid DexScreener boost active (promotion, not organic demand).
+Full scan 15:27 Brisbane: 26 scanned, 20 scored, 1 above 65. On-chain volume Normal (1.05x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: SPCX (Mint Authority still enabled), $1 (top 10 wallets hold 31.1% (gate 30%)).
+Removed for token safety: $1 (top 10 wallets hold 31.1% (gate 30%)), USELESS (top 10 wallets hold 39% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
