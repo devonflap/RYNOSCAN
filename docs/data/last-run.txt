@@ -1,3 +1,4 @@
-Hourly refresh 06:14 Brisbane: 4 tracked coins refreshed, 4 scored, 0 above 65. On-chain volume Strong (2.22x 7-day avg).
-Market: SOL neutral, ETH risk-on.
+Full scan 07:25 Brisbane: 25 scanned, 19 scored, 1 above 65. On-chain volume Strong (2.44x 7-day avg).
+Market: SOL neutral, ETH neutral.
+Removed for token safety: POPCAT (top 10 wallets hold 40.2% (gate 30%)), SPCX (Mint Authority still enabled), MVON (top 10 wallets hold 31.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
