@@ -1,5 +1,4 @@
-Full scan 02:27 Brisbane: 29 scanned, 23 scored, 2 above 65. On-chain volume Strong (1.72x 7-day avg).
-No longer bid-ready: PINO (Solana).
+Full scan 03:26 Brisbane: 29 scanned, 23 scored, 3 above 65. On-chain volume Strong (1.43x 7-day avg).
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: FARTCOIN (top 10 wallets hold 31.7% (gate 30%)), ANSEM (Single holder ownership), POPCAT (top 10 wallets hold 40.2% (gate 30%)), MVON (top 10 wallets hold 31.6% (gate 30%)), SPCX (Mint Authority still enabled), USELESS (top 10 wallets hold 38.4% (gate 30%)).
+Removed for token safety: FARTCOIN (top 10 wallets hold 31.7% (gate 30%)), ANSEM (Single holder ownership), POPCAT (top 10 wallets hold 40.2% (gate 30%)), MVON (top 10 wallets hold 31.6% (gate 30%)), AGENC (top 10 wallets hold 48.7% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
