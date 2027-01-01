@@ -1,4 +1,5 @@
-Full scan 23:28 Brisbane: 26 scanned, 22 scored, 1 above 65. On-chain volume Strong (1.75x 7-day avg).
+Full scan 00:25 Brisbane: 24 scanned, 19 scored, 1 above 65. On-chain volume Strong (1.48x 7-day avg).
+NEW bid-ready: PINO (Solana) Bull flag, opp 81, checks 5/6, stop 54.7% away, upside 164.1%. Entry 0.002141-0.0022955, stop 0.0010051, TP 0.0034314 / 0.0046446 / 0.0058578.
 Market: SOL neutral, ETH risk-on.
-Removed for token safety: USELESS (top 10 wallets hold 38.4% (gate 30%)), $1 (top 10 wallets hold 31.1% (gate 30%)).
+Removed for token safety: USELESS (top 10 wallets hold 38.4% (gate 30%)), AGENC (top 10 wallets hold 48.7% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
