@@ -1,4 +1,4 @@
-Full scan 08:27 Brisbane: 27 scanned, 21 scored, 1 above 65. On-chain volume Strong (2.43x 7-day avg).
+Full scan 09:26 Brisbane: 26 scanned, 18 scored, 1 above 65. On-chain volume Strong (2.49x 7-day avg).
 Market: SOL neutral, ETH neutral.
-Removed for token safety: POPCAT (top 10 wallets hold 40.2% (gate 30%)), ETCHY (top 10 wallets hold 51.1% (gate 30%)), MVON (top 10 wallets hold 31.6% (gate 30%)).
+Removed for token safety: POPCAT (top 10 wallets hold 40.2% (gate 30%)), SPCX (Mint Authority still enabled), MVON (top 10 wallets hold 31.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
