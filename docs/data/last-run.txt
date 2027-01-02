@@ -1,3 +1,4 @@
-Full scan 12:26 Brisbane: 25 scanned, 18 scored, 1 above 65. On-chain volume Strong (2.52x 7-day avg).
+Full scan 13:25 Brisbane: 25 scanned, 18 scored, 1 above 65. On-chain volume Strong (2.48x 7-day avg).
+NEW watch: SOLC (Solana) Breakout retest, opp 67, checks 3/6, stop 43.7% away, upside 179%; volume figures disagree; more sellers than buyers in the last hour; weak last 6h.
 Market: SOL neutral, ETH neutral.
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
