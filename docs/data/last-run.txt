@@ -1,5 +1,4 @@
-Full scan 03:24 Brisbane: 21 scanned, 16 scored, 0 above 65. On-chain volume Strong (3.79x 7-day avg).
-Signal PINO: stopped out, result -1.06R.
+Full scan 04:24 Brisbane: 23 scanned, 18 scored, 0 above 65. On-chain volume Strong (3.73x 7-day avg).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: SPCX (Mint Authority still enabled).
+Removed for token safety: MAX (Copycat token), SKYNET (top 10 wallets hold 32.7% (gate 30%)), USELESS (top 10 wallets hold 38.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
