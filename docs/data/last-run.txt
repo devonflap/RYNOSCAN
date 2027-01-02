@@ -1,5 +1,6 @@
-Full scan 10:27 Brisbane: 26 scanned, 19 scored, 2 above 65. On-chain volume Strong (2.47x 7-day avg).
-NEW bid-ready: SOLC (Solana) Breakout retest, opp 68, checks 2/6, stop 43.7% away, upside 179%. Entry 0.0012257-0.0014446, stop 0.00075178, TP 0.002023 / 0.0026731 / 0.0037253.
+Full scan 11:26 Brisbane: 26 scanned, 19 scored, 2 above 65. On-chain volume Strong (2.62x 7-day avg).
+No longer bid-ready: SOLC (Solana).
+Signal SOLC: stopped out, result -1.06R.
 Market: SOL neutral, ETH neutral.
-Removed for token safety: FARTCOIN (top 10 wallets hold 31.7% (gate 30%)), MVON (top 10 wallets hold 31.6% (gate 30%)).
+Removed for token safety: VINE (top 10 wallets hold 41.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
