@@ -1,4 +1,4 @@
-Full scan 01:26 Brisbane: 25 scanned, 19 scored, 0 above 65. On-chain volume Strong (3.69x 7-day avg).
+Full scan 02:25 Brisbane: 26 scanned, 20 scored, 0 above 65. On-chain volume Strong (3.57x 7-day avg).
 Market: SOL risk-off, ETH neutral. Reversals fail more often in a falling market, so size down.
-Removed for token safety: MAX (Copycat token).
+Removed for token safety: SPCX (Mint Authority still enabled), MAX (Copycat token), USELESS (top 10 wallets hold 38.6% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
