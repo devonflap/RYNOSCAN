@@ -1,6 +1,3 @@
-Full scan 11:26 Brisbane: 26 scanned, 19 scored, 2 above 65. On-chain volume Strong (2.62x 7-day avg).
-No longer bid-ready: SOLC (Solana).
-Signal SOLC: stopped out, result -1.06R.
+Full scan 12:26 Brisbane: 25 scanned, 18 scored, 1 above 65. On-chain volume Strong (2.52x 7-day avg).
 Market: SOL neutral, ETH neutral.
-Removed for token safety: VINE (top 10 wallets hold 41.4% (gate 30%)).
 Rule-based screen, not financial advice. Rules are untested until the log builds up.
